@@ -16,7 +16,7 @@
  "scenes": [
   {
    "type": "hook",
-   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/1.jpg",
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/bandeiras.jpg",
    "photo_cx": 0.5,
    "names": "PALMEIRAS",
    "small": "Tetra da Libertadores no sábado.",
@@ -26,7 +26,7 @@
   },
   {
    "type": "match",
-   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/2.jpg",
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/faixas.jpg",
    "photo_cx": 0.5,
    "label": "A MARATONA",
    "chapter": "Nº 01",
@@ -40,7 +40,7 @@
   },
   {
    "type": "match",
-   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/3.jpg",
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/doha.jpg",
    "photo_cx": 0.5,
    "label": "O CAMINHO NO CATAR",
    "chapter": "Nº 02",
@@ -54,7 +54,7 @@
   },
   {
    "type": "number",
-   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/4.jpg",
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/mane.jpg",
    "photo_cx": 0.5,
    "label": "O DETALHE",
    "chapter": "Nº 03",
@@ -69,8 +69,8 @@
   },
   {
    "type": "cta",
-   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/1.jpg",
-   "photo_cx": 0.3,
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/golnorte.jpg",
+   "photo_cx": 0.5,
    "lines": [
     "Ganha as 3?",
     "Ou o rival seca?"
@@ -84,8 +84,8 @@
     "Curtiu? Tem craques, lendas e bastidores todo dia.",
     "Segue aí!"
    ],
-   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/1.jpg",
-   "photo_cx": 0.3
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/bandeiras.jpg",
+   "photo_cx": 0.5
   }
  ]
 }
