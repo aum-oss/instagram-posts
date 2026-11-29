@@ -1,0 +1,91 @@
+{
+ "id": "futestrelas-2026-12-02-palmeiras-3-titulos",
+ "account": "futestrelas2026",
+ "handle": "@futestrelas2026",
+ "layout": "lenda",
+ "type": "reel",
+ "accent": [
+  40,
+  170,
+  90
+ ],
+ "cover_t": 1.0,
+ "static_hook": true,
+ "logo": "tools/logo_futestrelas.png",
+ "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
+ "scenes": [
+  {
+   "type": "hook",
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/1.jpg",
+   "photo_cx": 0.5,
+   "names": "PALMEIRAS",
+   "small": "Tetra da Libertadores no sábado.",
+   "big": "E pode vir mais.",
+   "slam": "3 TÍTULOS?",
+   "slam_at": 0
+  },
+  {
+   "type": "match",
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/2.jpg",
+   "photo_cx": 0.5,
+   "label": "A MARATONA",
+   "chapter": "Nº 01",
+   "date": "28/11 → 16/12",
+   "title": "3 taças em 19 dias",
+   "chips": [
+    "28/11 · Libertadores: TETRA ✓",
+    "06/12 · Final da Copa do Brasil x Grêmio",
+    "09 a 16/12 · Mundial no Catar"
+   ]
+  },
+  {
+   "type": "match",
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/3.jpg",
+   "photo_cx": 0.5,
+   "label": "O CAMINHO NO CATAR",
+   "chapter": "Nº 02",
+   "date": "COPA INTERCONTINENTAL",
+   "title": "Se passar, pega o PSG",
+   "chips": [
+    "09/12 · Toluca (México)",
+    "12/12 · Mamelodi Sundowns",
+    "16/12 · Final contra o PSG"
+   ]
+  },
+  {
+   "type": "number",
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/4.jpg",
+   "photo_cx": 0.5,
+   "label": "O DETALHE",
+   "chapter": "Nº 03",
+   "date": "06/12 → 09/12",
+   "number": "3",
+   "number_size": 600,
+   "lines": [
+    "Dias entre a final",
+    "e a estreia no Catar."
+   ],
+   "note": "Brasília, depois o outro lado do mundo."
+  },
+  {
+   "type": "cta",
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/1.jpg",
+   "photo_cx": 0.3,
+   "lines": [
+    "Ganha as 3?",
+    "Ou o rival seca?"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo_dark": 0.4,
+   "follow": true,
+   "lines": [
+    "Curtiu? Tem craques, lendas e bastidores todo dia.",
+    "Segue aí!"
+   ],
+   "photo": "2026-11/futestrelas-2026-12-02-palmeiras-3-titulos/fotos/1.jpg",
+   "photo_cx": 0.3
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "futestrelas-2026-12-05-pele-milesimo",
+ "account": "futestrelas2026",
+ "handle": "@futestrelas2026",
+ "layout": "lenda",
+ "type": "reel",
+ "accent": [
+  200,
+  164,
+  100
+ ],
+ "cover_t": 1.0,
+ "static_hook": true,
+ "logo": "tools/logo_futestrelas.png",
+ "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
+ "scenes": [
+  {
+   "type": "hook",
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/1.jpg",
+   "photo_cx": 0.5,
+   "names": "PELÉ",
+   "small": "19/11/1969, Maracanã.",
+   "big": "O gol mais esperado do mundo.",
+   "slam": "O MILÉSIMO.",
+   "slam_at": 0,
+   "slam_size": 130
+  },
+  {
+   "type": "match",
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/2.jpg",
+   "photo_cx": 0.5,
+   "label": "SANTOS x VASCO",
+   "chapter": "Nº 01",
+   "date": "19.11.1969",
+   "score": [
+    "Vasco",
+    "1",
+    "2",
+    "Santos"
+   ],
+   "title": "Pênalti no 2º tempo",
+   "chips": [
+    "65 mil no Maracanã, debaixo de chuva",
+    "O goleiro Andrada tocou na bola",
+    "Mas ela entrou"
+   ]
+  },
+  {
+   "type": "number",
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/1.jpg",
+   "photo_cx": 0.3,
+   "label": "O GOL 1000",
+   "chapter": "Nº 02",
+   "date": "MARACANÃ",
+   "number": "1000",
+   "number_size": 330,
+   "lines": [
+    "E a festa?",
+    "Ele dedicou o gol às crianças."
+   ],
+   "note": "\"Pensem nas criancinhas.\"",
+   "number_x": 110
+  },
+  {
+   "type": "match",
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/3.jpg",
+   "photo_cx": 0.5,
+   "label": "O DETALHE",
+   "chapter": "Nº 03",
+   "date": "A VOLTA OLÍMPICA",
+   "title": "Com a camisa do Vasco",
+   "chips": [
+    "Um jogador do Vasco vestiu Pelé com a camisa dele",
+    "E o Rei deu a volta no Maracanã"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/1.jpg",
+   "photo_cx": 0.7,
+   "lines": [
+    "Pelé ou Maradona?",
+    "Comenta aí."
+   ]
+  },
+  {
+   "type": "cta",
+   "photo_dark": 0.4,
+   "follow": true,
+   "lines": [
+    "Curtiu? Tem craques, lendas e bastidores todo dia.",
+    "Segue aí!"
+   ],
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/1.jpg",
+   "photo_cx": 0.7
+  }
+ ]
+}

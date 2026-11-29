@@ -1,0 +1,100 @@
+{
+ "id": "futestrelas-2026-12-04-revanche-2020",
+ "account": "futestrelas2026",
+ "handle": "@futestrelas2026",
+ "layout": "lenda",
+ "type": "reel",
+ "accent": [
+  30,
+  110,
+  190
+ ],
+ "cover_t": 1.0,
+ "static_hook": true,
+ "logo": "tools/logo_futestrelas.png",
+ "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
+ "scenes": [
+  {
+   "type": "hook",
+   "photo": "2026-11/futestrelas-2026-12-04-revanche-2020/fotos/1.jpg",
+   "photo_cx": 0.5,
+   "small": "Grêmio x Palmeiras: em 2021, deu Verdão.",
+   "big": "Domingo, de novo.",
+   "slam": "REVANCHE?",
+   "slam_at": 0,
+   "slam_size": 140
+  },
+  {
+   "type": "match",
+   "photo": "2026-11/futestrelas-2026-12-04-revanche-2020/fotos/1.jpg",
+   "photo_cx": 0.3,
+   "label": "FINAL DE 2020 · IDA",
+   "chapter": "Nº 01",
+   "date": "28.02.2021",
+   "score": [
+    "Grêmio",
+    "0",
+    "1",
+    "Palmeiras"
+   ],
+   "title": "Na Arena do Grêmio",
+   "chips": [
+    "Vantagem verde fora de casa"
+   ]
+  },
+  {
+   "type": "match",
+   "photo": "2026-11/futestrelas-2026-12-04-revanche-2020/fotos/2.jpg",
+   "photo_cx": 0.4,
+   "label": "FINAL DE 2020 · VOLTA",
+   "chapter": "Nº 02",
+   "date": "07.03.2021",
+   "score": [
+    "Palmeiras",
+    "2",
+    "0",
+    "Grêmio"
+   ],
+   "title": "Título invicto do Verdão",
+   "chips": [
+    "Gols de Wesley e Gabriel Menino",
+    "3 x 0 no agregado"
+   ]
+  },
+  {
+   "type": "number",
+   "photo": "2026-11/futestrelas-2026-12-04-revanche-2020/fotos/3.jpg",
+   "photo_cx": 0.5,
+   "label": "AGORA",
+   "chapter": "Nº 03",
+   "date": "DOMINGO, 06/12",
+   "number": "1ª",
+   "number_size": 560,
+   "lines": [
+    "Final em jogo único,",
+    "pela 1ª vez na história."
+   ],
+   "note": "Mané Garrincha, em Brasília."
+  },
+  {
+   "type": "cta",
+   "photo": "2026-11/futestrelas-2026-12-04-revanche-2020/fotos/4.jpg",
+   "photo_cx": 0.75,
+   "lines": [
+    "O Grêmio devolve?",
+    "Crava o placar."
+   ]
+  },
+  {
+   "type": "cta",
+   "photo_dark": 0.4,
+   "follow": true,
+   "lines": [
+    "Curtiu? Tem craques, lendas e bastidores todo dia.",
+    "Segue aí!"
+   ],
+   "photo": "2026-11/futestrelas-2026-12-04-revanche-2020/fotos/4.jpg",
+   "photo_cx": 0.75
+  }
+ ]
+}
