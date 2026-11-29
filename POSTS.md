@@ -34,3 +34,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-11-29 · nomad · RAIO-X Bhopal (3D) · agendado 29/11 10h30 Paris
 - 2026-11-30 · nomad · RAIO-X Caverna Tham Luang (3D) · agendado 30/11 10h30 Paris
 - 2026-12-01 · nomad · RAIO-X Apollo 13 (3D) · agendado 01/12 10h30 Paris
+- 2026-12-02 · nomad · RAIO-X Antártida/Endurance (3D) · agendado 02/12 10h30 Paris
