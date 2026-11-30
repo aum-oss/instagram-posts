@@ -35,4 +35,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-11-30 · nomad · RAIO-X Caverna Tham Luang (3D) · publicado 07h25 Paris (teste de horário, antecipado das 9h) · media 18123527453065328
 - 2026-12-01 · nomad · RAIO-X Apollo 13 (3D) · agendado 01/12 09h00 Paris
 - 2026-12-02 · nomad · RAIO-X Antártida/Endurance (3D) · agendado 02/12 09h00 Paris
-- 2026-12-04 · nomad · RAIO-X Alcatraz (3D) · agendado 04/12 09h00 Paris
+- 2026-12-04 · nomad · RAIO-X Alcatraz (3D) · publicado · media 18651657091030117
