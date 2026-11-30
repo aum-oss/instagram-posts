@@ -71,3 +71,4 @@
 - Est_dio_Doutor_Jorge_Ismael_de_Biasi_2025_Novorizontino_x_Sa.jpg —  (/mnt/user-data/uploads/logs-pc/fotos-instagram)
 - Jogo_do_acesso_e_retorno_para_S_rie_A1_do_Paulist_o_Novorizo.jpg —  (/mnt/user-data/uploads/logs-pc/fotos-instagram)
 - Torcida_na_expectativa_do_acesso_Novorizontino_x_Paysandu_20.jpg —  (/mnt/user-data/uploads/logs-pc/fotos-instagram)
+- (reuso) Bandeirão Camisa 12 — Anderson Bueno Pereira; Gaviões — Núcleo Editorial; Arena do Grêmio — ElFerno; Torcida do Corinthians na Neo Química Arena — SOCCER DIGITAL (2026-11/futestrelas-2026-11-30-corinthians-gremio-resultado/fotos)
