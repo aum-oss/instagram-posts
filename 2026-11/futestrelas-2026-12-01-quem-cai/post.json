@@ -1,0 +1,120 @@
+{
+ "id": "futestrelas-2026-12-01-quem-cai",
+ "account": "futestrelas2026",
+ "handle": "@futestrelas2026",
+ "layout": "lenda",
+ "type": "reel",
+ "accent": [
+  205,
+  26,
+  38
+ ],
+ "cover_t": 1.0,
+ "static_hook": true,
+ "logo": "tools/logo_futestrelas.png",
+ "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.0,
+   "photo": "2026-11/futestrelas-2026-12-01-quem-cai/fotos/1.jpg",
+   "photo_cx": 0.5,
+   "small": "Faltam 2 rebaixados.",
+   "big": "Quarta, 21h30.",
+   "slam": "QUEM CAI?",
+   "slam_at": 0
+  },
+  {
+   "type": "table",
+   "photo": "2026-11/futestrelas-2026-12-01-quem-cai/fotos/2.jpg",
+   "photo_cx": 0.5,
+   "label": "BRASILEIRÃO 2026",
+   "chapter": "Nº 01",
+   "date": "APÓS A 37ª RODADA",
+   "title": "Inter e Grêmio no Z4",
+   "highlight": "Internacional",
+   "cut_after": 2,
+   "cut_label": "ZONA DE REBAIXAMENTO",
+   "rows": [
+    [
+     14,
+     "Corinthians",
+     44,
+     "SG 0"
+    ],
+    [
+     15,
+     "Mirassol",
+     44,
+     "SG -7"
+    ],
+    [
+     16,
+     "Botafogo",
+     43,
+     "SG -12"
+    ],
+    [
+     17,
+     "Internacional",
+     41,
+     "SG -7"
+    ],
+    [
+     18,
+     "Grêmio",
+     41,
+     "SG -9"
+    ],
+    [
+     19,
+     "Remo",
+     32,
+     "caiu"
+    ],
+    [
+     20,
+     "Chapecoense",
+     24,
+     "caiu"
+    ]
+   ],
+   "note": "UFMG: Inter tem 88,8% de risco."
+  },
+  {
+   "type": "match",
+   "photo": "2026-11/futestrelas-2026-12-01-quem-cai/fotos/3.jpg",
+   "photo_cx": 0.5,
+   "label": "38ª RODADA · ÚLTIMA",
+   "chapter": "Nº 02",
+   "date": "QUARTA, 02/12 · 21H30",
+   "title": "Tudo às 21h30.",
+   "chips": [
+    "Grêmio x Mirassol: Grêmio precisa vencer",
+    "Cruzeiro x Inter: Inter precisa vencer",
+    "Santos x Botafogo: vitória salva",
+    "Remo x Corinthians: empate garante"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": "2026-11/futestrelas-2026-12-01-quem-cai/fotos/4.jpg",
+   "photo_cx": 0.5,
+   "lines": [
+    "Quem cai? Crava aí.",
+    "Colorado, gremista, alvinegro: comenta!"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": "2026-11/futestrelas-2026-12-01-quem-cai/fotos/4.jpg",
+   "photo_cx": 0.5,
+   "photo_dark": 0.4,
+   "follow": true,
+   "lines": [
+    "Curtiu? Tem craques, lendas e bastidores todo dia.",
+    "Segue aí!"
+   ]
+  }
+ ]
+}
