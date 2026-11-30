@@ -20,13 +20,8 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 | 2026-11-25 | noite 23h | Checklist de segurança do celular | carousel | publicado (media id 17914664556571641) |
 | 2026-11-26 | manhã 10h30 | Banpará confirma ataque hacker e suspende Pix; ~R$ 8,5 mi em Pix de conta do governo do Pará (Diário do Pará, DOL) | reel | publicado (media id 18243135907318615) |
 | 2026-11-26 | noite 23h | Sua senha vazou? | reel | publicado (media id 17960746782268064) |
-| 2026-11-27 | noite 23h | Entrevista falsa da Binance | reel (trial) | aprovado |
-| 2026-11-29 | noite 23h | Ative a verificação em duas etapas | reel | aprovado |
-| 2026-11-30 | noite 23h | Kit de segurança do nômade | carousel | aprovado |
 | 2026-11-24 | série 16h30 | Ataques Reais #1: a ligação que derrubou a MGM | reel (motion graphics) | publicado (media id 18106973594334458) |
 | 2026-11-26 | série 16h30 | Ataques Reais #2: deepfake da Gisele Bündchen | reel (motion graphics) | publicado (media id 17889797121501564) |
-| 2026-11-28 | série 16h30 | Ataques Reais #3: o falso Brad Pitt (narrado) | reel (motion graphics + voz) | aprovado |
-| 2026-12-01 | série 16h30 | Ataques Reais #4: fábricas de golpes (narrado, voz Adrian) | reel (motion graphics + voz) | aprovado |
 | 2026-11-25 | extra | McDonald's Japão: app invadido (formato novo, foto real) | reel (foto + voz) | publicado (18055450553821563) |
 | 2026-11-26 | extra 12h30 Brasília | FIFA confirma ataque hacker com acesso a dados pessoais e comerciais (Reuters, SBT News) | reel | publicado (media id 18117398360036677) |
 | 2026-11-27 | extra 11h07 Paris | Raio-X kit 72h (3D narrado) | reel (3D + voz) | publicado (media id 17930001813206101) |
