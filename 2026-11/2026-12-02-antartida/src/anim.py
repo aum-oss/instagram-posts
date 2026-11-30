@@ -54,10 +54,10 @@ for k, b in enumerate(boats3):
         t = (f - 1) / FPS; p = boat_pos(k, t)
         b.location = p; b.rotation_euler = (math.sin(t * 2 + k) * 0.05, 0, 0.6); b.keyframe_insert('location', frame=f); b.keyframe_insert('rotation_euler', frame=f)
 for i, m_ in enumerate(crew[:9]):
-    k = i % 3; off = Vector((-1.6 + (i // 3) * 1.6, 0, 0.35))
+    k = i % 3; ox = -1.6 + (i // 3) * 1.6; off = Vector((ox * math.cos(0.6), ox * math.sin(0.6), -0.28))
     for f in range(int(F(T_BOTES + 0.2)), int(F(s6)) + 2, 3):
         t = (f - 1) / FPS; m_.location = boat_pos(k, t) + off; m_.keyframe_insert('location', frame=f)
-    m_.scale = (0.7, 0.7, 0.7); m_.keyframe_insert('scale', frame=F(T_BOTES + 0.2))
+    m_.scale = (0.8, 0.8, 0.8); m_.keyframe_insert('scale', frame=F(T_BOTES + 0.2))
 for m_ in crew[9:]:
     key(m_, 'scale', T_BOTES + 0.1, (1, 1, 1)); key(m_, 'scale', T_BOTES + 0.4, (0, 0, 0))
 
@@ -70,12 +70,12 @@ for f in range(int(F(s6)) - 2, int(F(s7)) + 3, 2):
 # travessia das montanhas
 def trail(u):
     u = max(0.0, min(1.0, u)) * (len(TRAIL) - 1); i = min(int(u), len(TRAIL) - 2); k = u - i
-    a, b = Vector(TRAIL[i]), Vector(TRAIL[i + 1]); return a.lerp(b, k)
+    a, b = Vector(TRAIL[i]), Vector(TRAIL[i + 1]); p = a.lerp(b, k); p.z = hmt(p.x, p.y); return p
 for j, wk in enumerate(walkers):
     for f in range(int(F(s7)) - 2, int(F(s8)) + 3, 2):
         t = (f - 1) / FPS
-        p = trail((t - s7) / (s8 - s7) - j * 0.07)
-        wk.location = (p.x, p.y, p.z + 0.06 * abs(math.sin(t * 5 + j))); wk.rotation_euler = (0, 0, math.radians(-55))
+        p = trail((t - s7) / (s8 - s7) * 0.9 + 0.05 - j * 0.04)
+        wk.location = (p.x, p.y, p.z + 0.04 * abs(math.sin(t * 5 + j))); wk.rotation_euler = (0, 0, math.radians(-40))
         wk.keyframe_insert('location', frame=f); wk.keyframe_insert('rotation_euler', frame=f)
 # neve caindo na ilha
 for fl in flakes:
@@ -93,8 +93,8 @@ key(rboat, 'location', 0, (EX + 36, -36, -0.1)); key(rboat, 'location', T_CONTA 
 for k, wtr in enumerate(waiters):
     p = wtr.location.copy()
     key(wtr, 'location', T_VIVOS - 0.2 + k * 0.03, p.copy())
-    key(wtr, 'location', T_VIVOS + 0.1 + k * 0.03, (p.x, p.y, p.z + 0.5)); key(wtr, 'location', T_VIVOS + 0.4 + k * 0.03, p.copy())
-    key(wtr, 'location', T_VIVOS + 0.7 + k * 0.03, (p.x, p.y, p.z + 0.4)); key(wtr, 'location', T_VIVOS + 1.0 + k * 0.03, p.copy())
+    key(wtr, 'location', T_VIVOS + 0.1 + k * 0.03, (p.x, p.y, p.z + 0.3)); key(wtr, 'location', T_VIVOS + 0.4 + k * 0.03, p.copy())
+    key(wtr, 'location', T_VIVOS + 0.7 + k * 0.03, (p.x, p.y, p.z + 0.25)); key(wtr, 'location', T_VIVOS + 1.0 + k * 0.03, p.copy())
 
 # ------------------------------------------------------------ câmera
 bpy.ops.object.camera_add(); cam = bpy.context.object; S.camera = cam
@@ -104,13 +104,13 @@ c = cam.constraints.new('TRACK_TO'); c.target = tgt; c.track_axis = 'TRACK_NEGAT
 SEGS = [
     [(0.0, (-30, -26, 8), (-6, 0, 4), 24), (s2, (-24, -28, 7), (-3, 0, 4), 24), (s3, (4, -32, 8), (0, 0, 4), 24)],
     [(s3, (10, -30, 10), (0, 0, 3.5), 24), (T_DERIVA, (22, -55, 32), (0, 0, 0), 24), (s4, (18, -36, 16), (0, 0, 2), 24)],
-    [(s4, (20, -28, 8), (3, -2, 2.5), 24), (T_AFUND, (17, -25, 6), (1, 0, 1.5), 24), (T_SOZ, (20, -28, 9), (9, -4, 1), 24),
-     (T_NING, (14, -85, 65), (9, 0, 0), 24), (s5, (10, -95, 78), (9, 0, 0), 24)],
-    [(s5, (22, -24, 7), (10, -4, 1), 24), (T_QUEB, (24, -32, 10), (12, -2, 0), 24), (T_ILHA, (34, -44, 16), (45, 30, 4), 24), (s6, (40, -40, 16), (55, 40, 3), 24)],
-    [(s6, (WX + 10, -17, 4.5), (WX, 0, 1.8), 24), (s7, (WX + 2, -19, 6.5), (WX + 8, 0, 1.8), 24)],
-    [(s7, (MX - 4, -22, 5), (MX - 6, 0, 2), 24), (s8, (MX + 14, -20, 12), (MX + 6, 8, 6.5), 24)],
-    [(s8, (EX, -26, 8), (EX, 4, 2), 24), (T_HORIZ, (EX + 6, -28, 8), (EX + 14, -12, 1), 24), (s9, (EX + 2, -24, 7), (EX, 2, 1.5), 24)],
-    [(s9, (EX + 2, -24, 7), (EX, 2, 1.5), 24), (s10, (EX - 2, -21, 5), (EX, 3, 1.5), 26)],
+    [(s4, (20, -28, 8), (3, -2, 2.5), 24), (T_AFUND, (17, -25, 6), (1, 0, 1.5), 24), (T_SOZ, (19, -16, 3.5), (9, -5, 1.2), 28),
+     (T_NING - 0.4, (19, -17, 4), (9, -5, 1.2), 28), (s5, (10, -70, 60), (9, 0, 0), 24)],
+    [(s5, (18, -17, 3), (10, -5, 1), 28), (T_QUEB, (22, -20, 5), (12, -4, 0.5), 26), (T_BOTES + 0.5, (24, -19, 4), (15, -8, 0.6), 26), (s6, (58, 28, 5), (68, 47, 0.6), 26)],
+    [(s6, (WX + 6, -9, 4), (WX + 1, 0, 1.6), 28), (s7, (WX + 3, -10, 3.2), (WX + 6, 0, 1.6), 28)],
+    [(s7, (MX - 24, -16, 5), (MX - 12, -6, 2.5), 28), (s7 + (s8 - s7) * 0.5, (MX - 12, -8, 14), (MX - 1, 5, 11.5), 28), (s8, (MX - 4, 4, 19.5), (MX + 7, 16, 17), 28)],
+    [(s8, (EX + 2, -10, 3.2), (EX, 4, 1.4), 26), (T_HORIZ, (EX + 4, -8, 3.5), (EX + 30, -36, 1), 26), (s9, (EX + 2, -9, 3), (EX, 4, 1.2), 26)],
+    [(s9, (EX + 2, -9, 3), (EX, 4, 1.2), 26), (s10, (EX - 1, -7, 2.4), (EX, 4, 1.3), 26)],
     [(s10, (DX - 34, -34, 34), (DX, 0, 2), 24), (T_2022 + 1.5, (DX - 18, -10, 5), (DX - 3, 0, 1.6), 26),
      (T_DOC, (DX - 13, -4, 3.6), (DX - 5, -1.5, 1.4), 28), (TOTAL + 0.5, (DX - 20, -16, 7), (DX, 0, 1.6), 24)],
 ]

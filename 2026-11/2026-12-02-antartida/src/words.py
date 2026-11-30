@@ -9,7 +9,7 @@ TEXTS=["O que aconteceu com 28 homens perdidos na Antártida por quase 2 anos?",
 "Eles chegam à ilha certa, mas do lado errado. Para alcançar a estação baleeira, atravessam montanhas geladas a pé por 36 horas, sem parar.",
 "Na ilha, 22 homens esperam. Passam-se semanas, depois meses, sem nenhuma notícia de Shackleton. Ele tenta voltar 3 vezes, e o gelo bloqueia o caminho. Na quarta tentativa, em 30 de agosto de 1916, um navio aparece no horizonte.",
 "Eles tinham esperado 128 dias. Shackleton conta os homens. Ninguém tinha morrido. Os 28 voltaram vivos.",
-"E o Endurance? Ficou perdido por mais de 100 anos. Até 2022, quando foi encontrado a 3 quilômetros de profundidade, quase intacto. A busca virou o documentário Endurance, no Disney+. Qual história a gente explica no próximo? Comenta aí."]
+"E o Endurance? Ficou perdido por mais de 100 anos. Até 2022, quando foi encontrado a 3 quilômetros de profundidade, quase intacto. A busca virou o documentário Endurance, no Disney plus. Qual história a gente explica no próximo? Comenta aí."]
 SPOKEN={"28":"vinteeoito","2":"dois","1914":"milnovecentosecatorze","5":"cinco","3":"três","7":"sete","1.300":"mileтrezentos","16":"dezesseis","36":"trintaeseis","22":"vinteedois","30":"trinta","1916":"milnovecentosedezesseis","128":"centoevinteeoito","100":"cem","2022":"doismilevinteedois","Disney+":"disneymais"}
 def weight(w):
     s=w.strip(".,:;!?")

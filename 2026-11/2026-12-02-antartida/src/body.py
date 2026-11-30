@@ -17,25 +17,44 @@ WAVE = mat('wave', hexc('274a66')); BOAT = mat('boat', hexc('7a5a3a')); SEABED =
 WRECK = mat('wreck', hexc('5a4836')); WRECKW = mat('wreckw', hexc('5b4a38')); TXTG = mat('txtg', hexc('d8b24a')); FLAKE = mat('flake', hexc('ffffff'))
 STEAM = mat('steamc', hexc('3a3a3e'))
 
-def man(loc, name, s=1.0, coat=None, arms_up=False):
-    """homem de casaco e gorro, sem rosto."""
-    x, y, z = loc; P = []; cm = coat or random.choice(COAT)
-    P.append(cyl((x, y, z + 0.95 * s), 0.25 * s, 0.75 * s, cm, name='torso'))
-    P.append(sphere((x, y, z + 1.5 * s), 0.19 * s, SKIN, 'head', 2))
-    c_ = sphere((x, y, z + 1.6 * s), 0.2 * s, CAP, 'cap', 2); c_.scale = (1, 1, 0.65); P.append(c_)
-    P.append(cyl((x, y, z + 1.33 * s), 0.21 * s, 0.12 * s, cm, name='collar'))
+def man(loc, name, s=1.0, coat=None, arms_up=False, sit=False):
+    """explorador sem rosto: casaco, gorro, cachecol; origem nos pés (ou no assento se sit)."""
+    P = []; cm = coat or random.choice(COAT)
+    lift = -0.42 if sit else 0.0
+    P.append(cyl((0, 0, 1.0 * s + lift), 0.27 * s, 0.78 * s, cm, name='torso', bevel=0.05 * s))
+    P.append(cyl((0, 0, 1.4 * s + lift), 0.2 * s, 0.1 * s, CAP, name='scarf'))
+    P.append(sphere((0, 0, 1.57 * s + lift), 0.19 * s, SKIN, 'head', 3))
+    c_ = sphere((0, 0.01 * s, 1.64 * s + lift), 0.2 * s, CAP, 'cap', 3); c_.scale = (1, 1, 0.72); P.append(c_)
+    P.append(sphere((0, 0, 1.84 * s + lift), 0.06 * s, WHITEM, 'pompom', 2))
     for sx in (-1, 1):
-        a = cyl((x + sx * 0.33 * s, y, z + (1.35 if arms_up else 0.95) * s), 0.08 * s, 0.6 * s, cm, name='arm')
-        a.rotation_euler = (0, sx * (2.6 if arms_up else 0.25), 0); P.append(a)
-        P.append(cyl((x + sx * 0.12 * s, y, z + 0.33 * s), 0.1 * s, 0.6 * s, PANTS, name='leg'))
-        P.append(box((x + sx * 0.12 * s, y - 0.05 * s, z + 0.04 * s), (0.15 * s, 0.26 * s, 0.09 * s), BOOT, 'boot'))
-    return join(P, name)
+        if arms_up:
+            a = cyl((sx * 0.36 * s, 0, 1.4 * s + lift), 0.075 * s, 0.62 * s, cm, rot=(0, sx * 2.6, 0), name='arm')
+        else:
+            a = cyl((sx * 0.33 * s, -0.05 * s, 0.98 * s + lift), 0.075 * s, 0.62 * s, cm, rot=(0.25, sx * 0.2, 0), name='arm')
+        P.append(a)
+        P.append(sphere((sx * 0.37 * s, -0.12 * s, (0.7 if not arms_up else 1.72) * s + lift), 0.07 * s, BOOT, 'mitt', 2))
+        if sit:
+            P.append(cyl((sx * 0.13 * s, -0.25 * s, 0.22 * s), 0.1 * s, 0.5 * s, PANTS, rot=(math.pi / 2, 0, 0), name='thigh'))
+            P.append(cyl((sx * 0.13 * s, -0.5 * s, 0.0), 0.095 * s, 0.4 * s, PANTS, name='shin'))
+        else:
+            P.append(cyl((sx * 0.13 * s, 0, 0.35 * s), 0.1 * s, 0.62 * s, PANTS, name='leg'))
+            P.append(box((sx * 0.13 * s, -0.05 * s, 0.05 * s), (0.16 * s, 0.28 * s, 0.1 * s), BOOT, 'boot'))
+    o = join(P, name)
+    mnz = min(v.co.z for v in o.data.vertices) if not sit else -o.location.z
+    cx, cy, cz = o.location
+    for v in o.data.vertices: v.co.x += cx; v.co.y += cy; v.co.z += cz - (mnz + cz if not sit else 0)
+    o.location = loc; return o
 def cone(loc, r1, r2, depth, m, rot=(0, 0, 0), verts=48, name='cone'):
     bpy.ops.mesh.primitive_cone_add(radius1=r1, radius2=r2, depth=depth, location=loc, rotation=rot, vertices=verts)
     o = bpy.context.object; o.name = name; o.data.materials.append(m); return o
 def sphere(loc, r, m, name='sph', sub=3):
     bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=sub, radius=r, location=loc)
     o = bpy.context.object; o.name = name; o.data.materials.append(m); bpy.ops.object.shade_smooth(); return o
+def heightfield(cx, cy, size, n, hf, m, name):
+    bpy.ops.mesh.primitive_grid_add(x_subdivisions=n, y_subdivisions=n, size=size, location=(cx, cy, 0))
+    o = bpy.context.object; o.name = name
+    for v in o.data.vertices: v.co.z = hf(v.co.x + cx, v.co.y + cy)
+    o.data.materials.append(m); bpy.ops.object.shade_smooth(); return o
 def floe(loc, r, m, name='floe'):
     o = cyl(loc, r, 0.35, m, verts=random.choice([6, 7, 8, 9]), name=name)
     o.rotation_euler = (0, 0, random.uniform(0, 6.28)); o.scale = (1, random.uniform(0.6, 1.0), 1)
@@ -84,7 +103,7 @@ for k in range(70):
     a = random.uniform(0, 6.28); d = random.uniform(9, 60)
     floes.append(floe((math.cos(a) * d, math.sin(a) * d + 8, -0.2), random.uniform(1.5, 5), random.choice([ICE, ICE2, ICE3])))
 icesheet = box((0, 30, -0.25), (400, 300, 0.3), ICE, 'icesheet')
-crew = [man((random.uniform(5, 14), random.uniform(-8, -3), -0.1), 'crew%d' % k, 1.0) for k in range(14)]
+crew = [man((random.uniform(5, 14), random.uniform(-8, -3), 0.03), 'crew%d' % k, 1.0) for k in range(14)]
 tents = [cone((7 + k * 2.4, -1.5 + (k % 2) * 2.2, 0.55), 1.1, 0.05, 1.3, TENT, verts=4, name='tent') for k in range(5)]
 crates = [box((5 + k * 1.1, -3.6, 0.05 + 0.3), (0.8, 0.7, 0.6), WOOD, 'crate') for k in range(4)]
 boats3 = []
@@ -103,28 +122,41 @@ wm.start_position_x = -60
 caird = hull_mesh(7.0, 2.0, 1.1, BOAT, 'caird'); caird.location = (WX, 0, 0.8)
 sail_c = box((0.4, 0, 2.2), (0.08, 1.6, 2.2), SAIL, 'csail'); mast_c = cyl((0.4, 0, 1.8), 0.08, 3.2, WOOD, name='cmast')
 sail_c.location.x += WX; mast_c.location.x += WX
-cmen = [man((WX - 2.4 + k * 0.95, (k % 2) * 0.4 - 0.2, 1.0), 'cman%d' % k, 0.7) for k in range(6)]
+cmen = [man((WX - 2.4 + k * 0.95, (k % 2) * 0.4 - 0.2, 0.9), 'cman%d' % k, 0.8, sit=True) for k in range(6)]
 for o in [sail_c, mast_c] + cmen:
     bpy.context.view_layer.update(); o.parent = caird; o.matrix_parent_inverse = caird.matrix_world.inverted()
 
 # ------------------------------------------------ D: montanhas (x = MX)
 MX = 500.0
-box((MX, 40, -0.2), (190, 300, 0.2), SNOW, 'snowfield')
-peaks = []
-for k, (dx, dy, r, h) in enumerate(((-14, 30, 16, 26), (10, 40, 20, 34), (34, 26, 14, 22), (-30, 50, 18, 24), (0, 10, 12, 10))):
-    p = cone((MX + dx, dy, h / 2 - 0.5), r, 0.6, h, ROCKM if k % 2 else ICE2, verts=7, name='peak'); peaks.append(p)
-    cone((MX + dx, dy, h - 3), r * 0.28, 0.2, 6, SNOW, verts=7, name='peaksnow')
-# trilha subindo
-TRAIL = [(MX - 8, -6, 0.0), (MX - 3, 0, 1.8), (MX + 1, 5, 3.8), (MX + 5, 8, 5.6), (MX + 8, 10, 7.0)]
-walkers = [man(TRAIL[0], 'walker%d' % k, 0.9) for k in range(3)]
-ramp = box((MX + 0, 3, 1.5), (24, 22, 0.2), SNOW, 'ramp'); ramp.rotation_euler = (math.radians(-17), 0, math.radians(30))
+PEAKS = [(-16, 34, 24, 13), (12, 44, 30, 16), (34, 28, 18, 11), (-34, 52, 22, 12), (2, 14, 9, 9), (-6, 4, 5, 7)]
+def hmt(x, y):
+    x -= MX; z = 0.0
+    for dx, dy, hh, rr in PEAKS:
+        z += hh * math.exp(-((x - dx) ** 2 + (y - dy) ** 2) / (2 * rr * rr))
+    return z + 0.35 * math.sin(x * 0.7) * math.sin(y * 0.6)
+mtn = heightfield(MX, 30, 160, 180, hmt, SNOW, 'mountains')
+for k in range(26):
+    x, y = MX + random.uniform(-40, 40), random.uniform(10, 70)
+    if hmt(x, y) > 6:
+        r_ = sphere((x, y, hmt(x, y) - 0.3), random.uniform(1.0, 2.5), ROCKM, 'outcrop', 1); r_.scale = (1.3, 1, 0.6)
+TRAIL = [(MX - 14, -8), (MX - 9, -3), (MX - 4, 1), (MX - 1, 5), (MX + 2, 9), (MX + 5, 13), (MX + 8, 17)]
+TRAIL = [(x, y, hmt(x, y)) for x, y in TRAIL]
+walkers = [man(TRAIL[0], 'walker%d' % k, 1.0) for k in range(3)]
+rope = None
 
 # ------------------------------------------------ E: Ilha Elefante (x = EX)
 EX = 700.0
 box((EX, 40, -0.4), (190, 300, 0.2), SEA, 'sea2')
-beach = box((EX, 6, -0.1), (40, 14, 0.5), ROCKM, 'beach')
-cliff = cone((EX + 2, 26, 6), 28, 4, 16, ROCKM, verts=8, name='cliff'); cliff.scale = (1.4, 0.6, 1)
-cone((EX + 2, 26, 15), 10, 1, 4, SNOW, verts=8, name='cliffsnow').scale = (1.4, 0.6, 1)
+def hil(x, y):
+    x -= EX
+    beachz = 0.15
+    cl = 16 * (1 / (1 + math.exp(-(y - 17) * 0.45))) * math.exp(-(x / 34) ** 2)
+    edge = -1.2 * (1 / (1 + math.exp((y + 1) * 1.5)))
+    return beachz + cl + edge + 0.15 * math.sin(x * 0.9) * math.cos(y * 0.7)
+isl = heightfield(EX, 14, 90, 140, hil, ROCKM, 'elephant')
+for k in range(30):
+    x, y = EX + random.uniform(-30, 30), random.uniform(18, 34)
+    sphere((x, y, hil(x, y) + 0.2), random.uniform(1.5, 3.0), SNOW, 'snowpatch', 1).scale = (1.4, 1, 0.35)
 hut = []
 for k in range(2):
     hb = hull_mesh(5.5, 1.6, 0.9, BOAT, 'hutboat'); hb.location = (EX - 3 + k * 5.6, 8, 1.15); hb.rotation_euler = (math.pi, 0, 0); hut.append(hb)
@@ -132,7 +164,7 @@ for k in range(2):
 waiters = []
 for k in range(22):
     x = EX - 9 + (k % 11) * 1.6 + random.uniform(-0.3, 0.3); y = 3.2 + (k // 11) * 1.6 + random.uniform(-0.3, 0.3)
-    waiters.append(man((x, y, 0.15), 'waiter%d' % k, 0.9))
+    waiters.append(man((x, y, hil(x, y)), 'waiter%d' % k, 1.0))
 flakes = []
 for k in range(60):
     flakes.append(sphere((EX + random.uniform(-14, 14), random.uniform(-6, 10), 14), 0.07, FLAKE, 'flake', 1))
