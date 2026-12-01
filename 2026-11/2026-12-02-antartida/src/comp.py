@@ -104,7 +104,7 @@ def specials(im, t):
         (wtime(9, '128') - 0.1, wtime(9, 'Ninguém') - 0.1, '128 DIAS ESPERANDO', (150, 100, 30)),
         (wtime(9, 'Ninguém') - 0.1, SC[9] + 0.2, 'OS 28 VIVOS', (30, 120, 60)),
         (wtime(10, '2022') - 0.1, wtime(10, 'A', 1) - 0.1, '2022 · A 3 KM DE FUNDO', (20, 30, 60)),
-        (wtime(10, 'documentário') - 0.1, wtime(10, 'Qual') - 0.1, 'DOC: ENDURANCE · DISNEY+', (20, 20, 24)),
+        (wtime(10, 'documentário') - 0.1, wtime(10, 'E', 1) - 0.1, 'DOC: ENDURANCE · DISNEY+', (20, 20, 24)),
     ]
     for a, b, txt, bg in ev:
         if a <= t < b:
