@@ -29,7 +29,7 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-11-29 · nomad · RAIO-X Bhopal (3D) · publicado 09h52 Paris · media 18122729738082155
 - 2026-11-30 · nomad · RAIO-X Caverna Tham Luang (3D) · publicado 07h25 Paris (teste de horário, antecipado das 9h) · media 18123527453065328
 - 2026-12-01 · nomad · RAIO-X Apollo 13 (3D) · publicado manualmente pelo usuário ~06h20 Paris
-- 2026-12-02 · nomad · RAIO-X Antártida/Endurance (3D) · agendado 02/12 09h00 Paris
+- 2026-12-02 · nomad · RAIO-X Antártida/Endurance (3D) · publicado 09h04 Paris · media 18495205453129884
 - 2026-12-03 · nomad · RAIO-X Rio Hudson (3D) · agendado 03/12 09h00 Paris
 - 2026-12-04 · nomad · RAIO-X Césio-137 Goiânia (3D) · agendado 04/12 09h00 Paris
 - 2026-12-01 · nomad · RAIO-X Submarino Kursk (3D) · publicado 15h20 Paris (2º post do dia) · media 18018713660966620
