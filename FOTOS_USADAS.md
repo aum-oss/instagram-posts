@@ -73,3 +73,4 @@
 - Torcida_na_expectativa_do_acesso_Novorizontino_x_Paysandu_20.jpg —  (/mnt/user-data/uploads/logs-pc/fotos-instagram)
 - (reuso) Bandeirão Camisa 12 — Anderson Bueno Pereira; Gaviões — Núcleo Editorial; Arena do Grêmio — ElFerno; Torcida do Corinthians na Neo Química Arena — SOCCER DIGITAL (2026-11/futestrelas-2026-11-30-corinthians-gremio-resultado/fotos)
 - (reuso) Arena do Grêmio — ElFerno; Neo Química Arena à noite — Jorge Morales Piderit; Gaviões — Núcleo Editorial; Bandeirão Camisa 12 — Anderson Bueno Pereira (2026-11/futestrelas-2026-12-01-quem-cai/fotos)
+- (reuso) Arena do Grêmio — ElFerno; Neo Química Arena à noite — Jorge Morales Piderit; Neo Química Arena vista de fora — LuanCampSouza93; Gaviões — Núcleo Editorial (2026-12/futestrelas-2026-12-03-quem-caiu/fotos)
