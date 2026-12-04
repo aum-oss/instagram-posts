@@ -81,3 +81,7 @@
 - Torcida_do_Gr_mio_FBPA_em_1946_jpg.jpg — autor desconhecido, domínio público (idem)
 - Palmeiras_x_Coritiba___Allianz_Parque___Bandeiras_jpg.jpg — Genaron, CC BY-SA 4.0 (idem)
 - Palmeiras_2x1_Corinthians___Brasileir_o_2023___Allianz_Parqu.jpg — Genaron, CC BY-SA 4.0 (idem)
+- Alckmin_prestigia_inaugura__o_do_Museu_Pel__em_Santos___1445.jpg (Museu Pelé, parede do 1000) — Governo do Estado de SP, CC BY 2.0 (2026-11/futestrelas-2026-12-05-pele-milesimo)
+- Maracan__stadium_jpg.jpg — Leandro Neumann Ciuffo, CC BY 2.0 (idem)
+- Torcida_do_Vasco_jpg.jpg — Ivan Hernández, CC BY 2.0 (idem)
+- Estadio_Maracan___Rio_de_Janeiro_BRA_1__jpg.jpg e _2_ — Stefano Vigorelli, CC BY-SA 4.0 (idem)

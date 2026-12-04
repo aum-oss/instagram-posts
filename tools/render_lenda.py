@@ -530,9 +530,10 @@ def render(p, folder):
     # gancho rápido: várias fotos trocando a cada cut_every s no 1º quadro, com "soco" de zoom
     cut_every = p.get('cut_every', .45); cuts = []
     for pth in p.get('hook_cuts', []):
+        pth, cxp = (pth, .5) if isinstance(pth, str) else pth
         im = Image.open(pth).convert('RGB'); hh = im.height; ww = hh * OW / OH
         if ww > im.width: ww = im.width; hh = ww * OH / OW
-        x0 = max(0, (im.width - ww) / 2); y0 = (im.height - hh) / 2
+        x0 = max(0, min(im.width - ww, cxp * im.width - ww / 2)); y0 = (im.height - hh) / 2
         im = im.crop((int(x0), int(y0), int(x0 + ww), int(y0 + hh))).resize((OW, OH), Image.LANCZOS)
         cuts.append(grade(np.asarray(im, np.float32) * p.get('cut_dark', .62)))
     logo = Image.open(p['logo']).convert('RGBA') if p.get('logo') else None

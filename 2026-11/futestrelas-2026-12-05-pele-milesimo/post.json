@@ -9,25 +9,26 @@
   164,
   100
  ],
- "cover_t": 1.0,
+ "cover_t": 0.2,
  "static_hook": true,
  "logo": "tools/logo_futestrelas.png",
  "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
  "scenes": [
   {
    "type": "hook",
-   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/1.jpg",
-   "photo_cx": 0.5,
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/mil.jpg",
+   "photo_cx": 0.15,
    "names": "PELÉ",
    "small": "19/11/1969, Maracanã.",
    "big": "O gol mais esperado do mundo.",
    "slam": "O MILÉSIMO.",
    "slam_at": 0,
-   "slam_size": 130
+   "slam_size": 130,
+   "photo_dark": 0.62
   },
   {
    "type": "match",
-   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/2.jpg",
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/mara.jpg",
    "photo_cx": 0.5,
    "label": "SANTOS x VASCO",
    "chapter": "Nº 01",
@@ -40,15 +41,14 @@
    ],
    "title": "Pênalti no 2º tempo",
    "chips": [
-    "65 mil no Maracanã, debaixo de chuva",
-    "O goleiro Andrada tocou na bola",
-    "Mas ela entrou"
+    "65 mil no Maracanã, na chuva",
+    "Andrada tocou na bola… e ela entrou"
    ]
   },
   {
    "type": "number",
-   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/1.jpg",
-   "photo_cx": 0.3,
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/mil.jpg",
+   "photo_cx": 0.15,
    "label": "O GOL 1000",
    "chapter": "Nº 02",
    "date": "MARACANÃ",
@@ -63,21 +63,21 @@
   },
   {
    "type": "match",
-   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/3.jpg",
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/vasco.jpg",
    "photo_cx": 0.5,
    "label": "O DETALHE",
    "chapter": "Nº 03",
    "date": "A VOLTA OLÍMPICA",
    "title": "Com a camisa do Vasco",
    "chips": [
-    "Um jogador do Vasco vestiu Pelé com a camisa dele",
-    "E o Rei deu a volta no Maracanã"
+    "Um rival vestiu nele a camisa do Vasco",
+    "E o Rei deu a volta olímpica"
    ]
   },
   {
    "type": "cta",
-   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/1.jpg",
-   "photo_cx": 0.7,
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/mara2.jpg",
+   "photo_cx": 0.5,
    "lines": [
     "Pelé ou Maradona?",
     "Comenta aí."
@@ -88,11 +88,24 @@
    "photo_dark": 0.4,
    "follow": true,
    "lines": [
-    "Curtiu? Tem craques, lendas e bastidores todo dia.",
-    "Segue aí!"
+    "Toda semana tem lenda aqui.",
+    "Segue pra não perder!"
    ],
-   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/1.jpg",
-   "photo_cx": 0.7
+   "photo": "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/noite.jpg",
+   "photo_cx": 0.5
   }
- ]
+ ],
+ "read_base": 1.0,
+ "read_per_word": 0.3,
+ "min_dur": 3.0,
+ "hook_cuts": [
+  [
+   "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/mil.jpg",
+   0.15
+  ],
+  "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/noite.jpg",
+  "2026-11/futestrelas-2026-12-05-pele-milesimo/fotos/vasco.jpg"
+ ],
+ "cut_every": 0.45,
+ "hook_punch": true
 }
