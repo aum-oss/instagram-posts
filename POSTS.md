@@ -42,3 +42,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - Tokaimura, Japão, 1999 (acidente nuclear) · pedido 2x por @cr7s_iuuu67 · avisar ele quando sair
 - Mineiros do Chile (2010)
 - Juliane Koepcke (queda de avião na Amazônia, 1971)
+- 2026-12-05 · nomad · RAIO-X Crianças na Amazônia (3D, visual com texturas) · pronto, usuário publica manualmente
