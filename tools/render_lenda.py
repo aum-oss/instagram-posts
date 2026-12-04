@@ -249,7 +249,7 @@ def scene_hook(frame, t, s, ctx):
         for i, ln in enumerate(wrap(s['names'], fn, XR - X0)):
             reveal(frame, text_img(ln, fn, acc), X0 - 4, yn, t, .0 + i * .08, .4); yn += int(s.get('names_size', 104) * 1.05)
         y = max(y, yn + 40)
-    for i, ln in enumerate(wrap(small, f1, XR - X0)):
+    for i, ln in enumerate(wrap(small, f1, XR - X0) if small else []):
         reveal(frame, text_img(ln, f1, IVORY), X0, y, t, .05 + i * .08, .45); y += 66
     y += 10
     for i, ln in enumerate(wrap(big, f2, XR - X0)):
@@ -527,9 +527,18 @@ def render(p, folder):
             im = im.crop((int(x0), int(y0), int(x0 + ww), int(y0 + hh))).resize((OW, OH), Image.LANCZOS)
             dark = sc_.get('photo_dark', .55 if i else .8)
             photo_bg[i] = grade(np.asarray(im, np.float32) * dark)
+    # gancho rápido: várias fotos trocando a cada cut_every s no 1º quadro, com "soco" de zoom
+    cut_every = p.get('cut_every', .45); cuts = []
+    for pth in p.get('hook_cuts', []):
+        im = Image.open(pth).convert('RGB'); hh = im.height; ww = hh * OW / OH
+        if ww > im.width: ww = im.width; hh = ww * OH / OW
+        x0 = max(0, (im.width - ww) / 2); y0 = (im.height - hh) / 2
+        im = im.crop((int(x0), int(y0), int(x0 + ww), int(y0 + hh))).resize((OW, OH), Image.LANCZOS)
+        cuts.append(grade(np.asarray(im, np.float32) * p.get('cut_dark', .62)))
     logo = Image.open(p['logo']).convert('RGBA') if p.get('logo') else None
     credit_im = text_img(p['credit'], I('Medium', 22), (225, 225, 232)) if p.get('credit') else None
-    durs = [max(float(s.get('dur', 4.0)), read_dur(s)) for s in scenes]
+    rb, rw = p.get('read_base', READ_BASE), p.get('read_per_word', READ_PER_WORD)
+    durs = [max(float(s.get('dur', p.get('min_dur', 4.0))), round(rb + rw * scene_words(s), 1)) for s in scenes]
     print('durações:', durs)
     starts = np.cumsum([0] + durs[:-1]); total = sum(durs)
     wav = os.path.join(folder, '_trilha.wav')
@@ -554,7 +563,19 @@ def render(p, folder):
         cy = (OH - H) * (.5 + .45 * math.cos(T * .09))
         src = photo_bg.get(k, bg)
         if k == 0 and p.get('static_hook'): cx, cy = (OW - W) / 2, (OH - H) / 2
-        frame = src.crop((int(cx), int(cy), int(cx) + W, int(cy) + H)).convert('RGBA')
+        tc = None
+        if k == 0 and cuts:
+            ci = int(t / cut_every)
+            if ci < len(cuts): src = cuts[ci]; tc = t - ci * cut_every
+            else: tc = t - len(cuts) * cut_every
+        elif k == 0 and p.get('hook_punch'): tc = t
+        fr = src.crop((int(cx), int(cy), int(cx) + W, int(cy) + H))
+        if tc is not None and p.get('hook_punch', True):
+            z = 1 + .12 * (1 - ease(tc / .3))
+            if z > 1.002:
+                w2, h2 = int(W / z), int(H / z)
+                fr = fr.crop(((W - w2) // 2, (H - h2) // 2, (W - w2) // 2 + w2, (H - h2) // 2 + h2)).resize((W, H), Image.BILINEAR)
+        frame = fr.convert('RGBA')
         frame.alpha_composite(darken)
         layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         tt = 10.0 if (k == 0 and p.get('static_hook')) else t

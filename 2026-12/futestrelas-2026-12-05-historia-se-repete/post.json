@@ -1,0 +1,108 @@
+{
+ "id": "futestrelas-2026-12-05-historia-se-repete",
+ "account": "futestrelas2026",
+ "handle": "@futestrelas2026",
+ "layout": "lenda",
+ "type": "reel",
+ "accent": [
+  40,
+  170,
+  90
+ ],
+ "cover_t": 0.2,
+ "static_hook": true,
+ "logo": "tools/logo_futestrelas.png",
+ "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
+ "hook_cuts": [
+  "2026-12/futestrelas-2026-12-05-historia-se-repete/fotos/h1.jpg",
+  "2026-12/futestrelas-2026-12-05-historia-se-repete/fotos/h2.jpg",
+  "2026-12/futestrelas-2026-12-05-historia-se-repete/fotos/h3.jpg"
+ ],
+ "cut_every": 0.45,
+ "hook_punch": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "photo": "2026-12/futestrelas-2026-12-05-historia-se-repete/fotos/h1.jpg",
+   "photo_cx": 0.5,
+   "photo_dark": 0.62,
+   "names": "PALMEIRAS x GRÊMIO",
+   "big": "Já vimos esse filme.",
+   "slam": "2020 DE NOVO?",
+   "slam_at": 0,
+   "slam_size": 118,
+   "small": ""
+  },
+  {
+   "type": "match",
+   "photo": "2026-12/futestrelas-2026-12-05-historia-se-repete/fotos/p2020.jpg",
+   "photo_cx": 0.5,
+   "label": "2020",
+   "chapter": "Nº 01",
+   "date": "07.03.2021",
+   "score": [
+    "Palmeiras",
+    "2",
+    "0",
+    "Grêmio"
+   ],
+   "title": "A dobradinha",
+   "chips": [
+    "Jan/21: Libertadores",
+    "Mar/21: Copa do Brasil em cima do Grêmio"
+   ]
+  },
+  {
+   "type": "match",
+   "photo": "2026-12/futestrelas-2026-12-05-historia-se-repete/fotos/brasilia.jpg",
+   "photo_cx": 0.5,
+   "label": "2026",
+   "chapter": "Nº 02",
+   "date": "06.12 · BRASÍLIA",
+   "title": "O mesmo roteiro",
+   "chips": [
+    "28/11: tetra da Libertadores",
+    "06/12: final com o Grêmio em Brasília"
+   ]
+  },
+  {
+   "type": "number",
+   "photo": "2026-12/futestrelas-2026-12-05-historia-se-repete/fotos/gremio.jpg",
+   "photo_cx": 0.5,
+   "label": "O TROCO",
+   "chapter": "Nº 03",
+   "date": "DOMINGO",
+   "number": "8",
+   "number_size": 700,
+   "number_x": 420,
+   "lines": [
+    "dias",
+    "entre as duas taças."
+   ],
+   "note": "O Grêmio quer o hexa e o troco."
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-05-historia-se-repete/fotos/cta.jpg",
+   "photo_cx": 0.5,
+   "lines": [
+    "História se repete ou o Grêmio dá o troco?",
+    "Crava o placar aí."
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-05-historia-se-repete/fotos/h2.jpg",
+   "photo_cx": 0.6,
+   "photo_dark": 0.4,
+   "follow": true,
+   "lines": [
+    "Domingo tem o resultado aqui.",
+    "Segue pra não perder!"
+   ]
+  }
+ ],
+ "read_base": 1.0,
+ "read_per_word": 0.3,
+ "min_dur": 3.0
+}
