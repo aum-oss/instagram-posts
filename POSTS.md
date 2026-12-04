@@ -1,5 +1,7 @@
 # Posts do @digitalnomad2050
 
+> A partir de 04/12/2026: o nomad NÃO tem mais acesso ao Windsor. Claude só faz os vídeos e manda; o usuário publica. Não criar tarefas agendadas de publicação pro nomad. Windsor só pro @futestrelas2026.
+
 Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 
 | Data | Slot | Tema | Formato | Status |
@@ -31,7 +33,7 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-12-01 · nomad · RAIO-X Apollo 13 (3D) · publicado manualmente pelo usuário ~06h20 Paris
 - 2026-12-02 · nomad · RAIO-X Antártida/Endurance (3D) · publicado 09h04 Paris · media 18495205453129884
 - 2026-12-03 · nomad · RAIO-X Rio Hudson (3D) · publicado 09h03 Paris · media 18107178185455832
-- 2026-12-04 · nomad · RAIO-X Túnel do Banco Central (3D) · agendado 04/12 09h00 Paris
+- 2026-12-04 · nomad · RAIO-X Túnel do Banco Central (3D) · NÃO publicado automaticamente (Windsor fora) · usuário publica manualmente
 - 2026-12-02 · nomad · RAIO-X Césio-137 Goiânia (3D) · publicado 19h46 Paris (teste noturno) · media 18112895198280352
 - 2026-12-01 · nomad · RAIO-X Submarino Kursk (3D) · publicado 15h20 Paris (2º post do dia) · media 18018713660966620
 - 2026-11-30 · nomad · RAIO-X Alcatraz (3D) · publicado 14h05 Paris (2º post do dia, teste de horário) · media 18141414877630603 (post anterior 18651657091030117 apagado pelo usuário)
