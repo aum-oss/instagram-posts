@@ -44,3 +44,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - Juliane Koepcke (queda de avião na Amazônia, 1971)
 - 2026-12-05 · nomad · RAIO-X Crianças na Amazônia v2 (foco nas crianças, sem o cão) · pronto, usuário publica manualmente
 - 2026-12-06 · nomad · RAIO-X 11 de Setembro parte 1 (3D) · pronto, usuário publica manualmente
+- 2026-12-06 · nomad · RAIO-X Juliane parte 1 (3D, termina com 'continua na parte 2') · pronto, usuário publica
