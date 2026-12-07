@@ -231,7 +231,9 @@ export const Reel: React.FC = () => {
   const aval = t >= avA - 0.2 && t < s8 ? interpolate(t, [avA - 0.2, avA + 1.0, avA + 2.6, s8 - 0.5], [0, 1, 0.85, 0.25], clamp) : 0;
   const shake = aval > 0.3 ? Math.sin(t * 47) * 10 * aval : (t >= SLIDE0 && t < SLIDE0 + 1.2 ? Math.sin(t * 53) * 12 * (1 - (t - SLIDE0) / 1.2) : 0);
   const night = t < s2 || (t >= s4 && t < s5) || (t >= s7 && t < s8);
-  const frameNo = String(Math.min(f + 1, Math.ceil(TOTAL * FPS))).padStart(5, '0');
+  const SHF = Math.round(((TIMING as any).shift || 0) * FPS);
+  const fsrc = t >= FOL[0] + FOL[1] ? f - SHF : t >= FOL[0] ? Math.round(FOL[0] * FPS) : f;
+  const frameNo = String(Math.min(fsrc + 1, Math.ceil((TOTAL - ((TIMING as any).shift || 0)) * FPS))).padStart(5, '0');
   return (
     <AbsoluteFill style={{background: NAVY}}>
       <style>{fontFace}</style>

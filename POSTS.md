@@ -47,3 +47,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-12-06 · nomad · RAIO-X Juliane parte 1 (3D, termina com 'continua na parte 2') · pronto, usuário publica
 - 2026-12-07 · nomad · RAIO-X Juliane parte 2 (3D) · pronto, usuário publica
 - 2026-12-08 · nomad · RAIO-X Andes 1972 parte 1 (3D Blender + Remotion, narração Adrian, legenda palavra a palavra conferida com Whisper) · pronto, usuário publica
+- 2026-12-09 · nomad · RAIO-X Andes 1972 parte 2 (3D + Remotion, Whisper; tela 'Já segue' com voz) · pronto, usuário publica
