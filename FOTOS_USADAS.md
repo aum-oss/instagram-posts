@@ -88,3 +88,6 @@
 - mane_garrincha_externo.jpg — "Estadio Mane Garrincha 02.jpg", Luis Dantas, domínio público (2026-12/futestrelas-2026-12-07-final-copa-do-brasil)
 - allianz_jogo_2022.jpg — "Palmeiras atletico mg brasileiro 2022.png", TV Alviverde, CC BY 3.0 (2026-12/futestrelas-2026-12-07-final-copa-do-brasil)
 - allianz_jogo_mai2022.jpg — "Palmeiras fluminense 08mai2022.png", TV Alviverde, CC BY 3.0 (2026-12/futestrelas-2026-12-07-final-copa-do-brasil)
+- Doha_Dhow_Harbour_Skyline_View_at_Night_07 e _11 — Zairon, CC BY 4.0 (2026-12/futestrelas-2026-12-08-esquenta-toluca)
+- Estadio_Nemesio_Diez_-_Clausura_2025_final_(2), (6), (8) — Morogris, CC BY-SA 4.0 (idem)
+- PSG_Ultras_in_2019 — Vincenzo.togni, CC BY-SA 4.0 (idem)

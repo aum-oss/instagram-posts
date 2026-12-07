@@ -1,0 +1,102 @@
+{
+ "id": "futestrelas-2026-12-08-esquenta-toluca",
+ "account": "futestrelas2026",
+ "handle": "@futestrelas2026",
+ "layout": "lenda",
+ "type": "reel",
+ "accent": [
+  40,
+  170,
+  90
+ ],
+ "cover_t": 0.2,
+ "static_hook": true,
+ "logo": "tools/logo_futestrelas.png",
+ "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
+ "hook_cuts": [
+  "2026-12/futestrelas-2026-12-08-esquenta-toluca/fotos/doha.jpg",
+  "2026-12/futestrelas-2026-12-08-esquenta-toluca/fotos/tol_fogos.jpg",
+  "2026-12/futestrelas-2026-12-08-esquenta-toluca/fotos/tol_cheio.jpg"
+ ],
+ "cut_every": 0.45,
+ "hook_punch": true,
+ "read_base": 1.0,
+ "read_per_word": 0.3,
+ "min_dur": 3.0,
+ "scenes": [
+  {
+   "type": "hook",
+   "photo": "2026-12/futestrelas-2026-12-08-esquenta-toluca/fotos/doha.jpg",
+   "photo_cx": 0.5,
+   "photo_dark": 0.6,
+   "names": "PALMEIRAS x TOLUCA",
+   "small": "",
+   "big": "Quarta, 14h, no Catar.",
+   "slam": "O EX ESTÁ LÁ.",
+   "slam_at": 0,
+   "slam_size": 118
+  },
+  {
+   "type": "match",
+   "photo": "2026-12/futestrelas-2026-12-08-esquenta-toluca/fotos/tol_campo.jpg",
+   "photo_cx": 0.5,
+   "label": "TOLUCA",
+   "chapter": "Nº 01",
+   "date": "09.12 · DOHA",
+   "title": "Luan, do outro lado",
+   "chips": [
+    "12 títulos pelo Palmeiras",
+    "Hoje é zagueiro do Toluca"
+   ]
+  },
+  {
+   "type": "match",
+   "photo": "2026-12/futestrelas-2026-12-08-esquenta-toluca/fotos/doha2.jpg",
+   "photo_cx": 0.5,
+   "label": "O CAMINHO",
+   "chapter": "Nº 02",
+   "date": "09 · 12 · 16/12",
+   "title": "Toluca, Sundowns e PSG",
+   "chips": [
+    "12/12: Mamelodi Sundowns",
+    "16/12: final contra o PSG"
+   ]
+  },
+  {
+   "type": "number",
+   "photo": "2026-12/futestrelas-2026-12-08-esquenta-toluca/fotos/psg.jpg",
+   "photo_cx": 0.5,
+   "label": "O PSG",
+   "chapter": "Nº 03",
+   "date": "FINAL 2025",
+   "number": "4",
+   "number_size": 700,
+   "number_x": 420,
+   "lines": [
+    "pênaltis defendidos",
+    "contra o Flamengo."
+   ],
+   "note": "E o PSG espera na final de novo."
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-08-esquenta-toluca/fotos/tol_cheio.jpg",
+   "photo_cx": 0.5,
+   "lines": [
+    "O ex do Verdão vai pesar?",
+    "Crava o placar aí."
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-08-esquenta-toluca/fotos/doha.jpg",
+   "photo_cx": 0.6,
+   "photo_dark": 0.4,
+   "follow": true,
+   "lines": [
+    "Quarta tem o resultado aqui.",
+    "Segue pra não perder!"
+   ]
+  }
+ ]
+}
