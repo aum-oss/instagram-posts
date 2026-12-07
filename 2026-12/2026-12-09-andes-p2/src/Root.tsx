@@ -16,7 +16,7 @@ const SC: number[] = (TIMING as any).scenes.map((s: number[]) => s[0]);
 const TOTAL: number = (TIMING as any).total;
 const FOL: number[] = (TIMING as any).follow;
 const WD = WORDS as [string, number, number][][];
-const [s1, s2, s3, s4, s5, s6, s7, s8, s9, s10] = SC;
+const [s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11] = SC;
 const wt = (sc: number, w: string, k = 0) => WD[sc - 1].filter((x) => x[0].replace(/[.,:!?…“”"]/g, '').toLowerCase() === w.toLowerCase())[k][1];
 const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
 const ramp = (t: number, a: number, b: number) => interpolate(t, [a, b], [0, 1], clamp);
@@ -225,13 +225,27 @@ const Reveal: React.FC<{t: number}> = ({t}) => {
 };
 
 const Film: React.FC<{t: number}> = ({t}) => {
-  if (t < s10 - 0.1) return null;
+  if (t < s10 - 0.1 || t >= s11) return null;
   const s = spring({frame: Math.round((t - s10 + 0.1) * FPS), fps: FPS, config: {damping: 13, stiffness: 150}});
   return (
     <AbsoluteFill style={{background: `rgba(11,29,46,${0.78 * Math.min(1, s)})`, justifyContent: 'center', alignItems: 'center'}}>
       <div style={{fontFamily: 'ID', fontWeight: 700, fontSize: 46, color: STEEL, letterSpacing: 10, opacity: s}}>PARA ASSISTIR</div>
       <div style={{fontFamily: 'ID', fontWeight: 900, fontSize: 118, color: ICE, lineHeight: 1.02, textAlign: 'center', marginTop: 22, transform: `scale(${0.8 + 0.2 * s})`}}>A Sociedade<br />da Neve</div>
       <div style={{marginTop: 34, padding: '14px 34px', borderRadius: 14, background: '#E50914', color: 'white', fontFamily: 'ID', fontWeight: 900, fontSize: 46, opacity: s}}>Netflix · 2023</div>
+    </AbsoluteFill>
+  );
+};
+
+const Ask: React.FC<{t: number}> = ({t}) => {
+  if (t < s11) return null;
+  const s = spring({frame: Math.round((t - s11) * FPS), fps: FPS, config: {damping: 12, stiffness: 160}});
+  const s2_ = spring({frame: Math.round((t - wt(11, 'Responda') + 0.1) * FPS), fps: FPS, config: {damping: 12, stiffness: 160}});
+  return (
+    <AbsoluteFill style={{background: 'rgba(11,29,46,0.85)', justifyContent: 'center', alignItems: 'center', padding: 70}}>
+      <div style={{fontFamily: 'ID', fontWeight: 900, fontSize: 104, lineHeight: 1.05, color: ICE, textAlign: 'center', transform: `scale(${0.8 + 0.2 * s})`, opacity: s}}>
+        E vocês, sabem qual foi <span style={{color: STEEL}}>essa decisão?</span>
+      </div>
+      <div style={{marginTop: 50, padding: '20px 44px', borderRadius: 20, background: STEEL, color: 'white', fontFamily: 'ID', fontWeight: 900, fontSize: 58, opacity: s2_, transform: `scale(${0.8 + 0.2 * s2_})`}}>Responda nos comentários 👇</div>
     </AbsoluteFill>
   );
 };
@@ -244,7 +258,7 @@ export const Reel: React.FC = () => {
   const snow = valley ? 0 : t < s5 ? 0.45 : t >= s9 ? 0.5 : 0.2;
   const SHF = Math.round(((TIMING as any).shift || 0) * FPS);
   const fsrc = t >= FOL[0] + FOL[1] ? f - SHF : t >= FOL[0] ? Math.round(FOL[0] * FPS) : f;
-  const frameNo = String(Math.min(fsrc + 1, Math.ceil((TOTAL - ((TIMING as any).shift || 0)) * FPS))).padStart(5, '0');
+  const frameNo = String(Math.min(fsrc + 1, 2858)).padStart(5, '0');
   const capOn = t < s10 - 0.1;
   return (
     <AbsoluteFill style={{background: NAVY}}>
@@ -262,6 +276,7 @@ export const Reel: React.FC = () => {
       <Question t={t} />
       {capOn ? <Caption t={t} /> : null}
       <Film t={t} />
+      <Ask t={t} />
       <Follow t={t} />
       {t >= FOL[0] && t < FOL[0] + FOL[1] ? null : <Tag />}
       <Audio src={staticFile('voice.wav')} />
