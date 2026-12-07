@@ -1,0 +1,105 @@
+{
+ "id": "futestrelas-2026-12-08-cr7-faltam-12",
+ "account": "futestrelas2026",
+ "handle": "@futestrelas2026",
+ "layout": "lenda",
+ "type": "reel",
+ "accent": [
+  214,
+  170,
+  60
+ ],
+ "cover_t": 0.2,
+ "static_hook": true,
+ "logo": "tools/logo_futestrelas.png",
+ "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
+ "hook_cuts": [
+  [
+   "2026-12/futestrelas-2026-12-08-cr7-faltam-12/fotos/manu.jpg",
+   0.3
+  ],
+  "2026-12/futestrelas-2026-12-08-cr7-faltam-12/fotos/real_v_p.jpg",
+  "2026-12/futestrelas-2026-12-08-cr7-faltam-12/fotos/alnassr_gol.jpg"
+ ],
+ "cut_every": 0.45,
+ "hook_punch": true,
+ "read_base": 1.0,
+ "read_per_word": 0.3,
+ "min_dur": 3.0,
+ "scenes": [
+  {
+   "type": "hook",
+   "photo": "2026-12/futestrelas-2026-12-08-cr7-faltam-12/fotos/real_v_p.jpg",
+   "photo_cx": 0.5,
+   "photo_dark": 0.6,
+   "names": "CRISTIANO RONALDO",
+   "small": "",
+   "big": "988 gols. Aos 41 anos.",
+   "slam": "FALTAM 12.",
+   "slam_at": 0,
+   "slam_size": 130
+  },
+  {
+   "type": "match",
+   "photo": "2026-12/futestrelas-2026-12-08-cr7-faltam-12/fotos/real_v2_p.jpg",
+   "photo_cx": 0.5,
+   "label": "REAL MADRID",
+   "chapter": "Nº 01",
+   "date": "2009 – 2018",
+   "title": "450 gols no Real",
+   "chips": [
+    "O clube onde mais marcou",
+    "Hoje joga no Al Nassr"
+   ]
+  },
+  {
+   "type": "match",
+   "photo": "2026-12/futestrelas-2026-12-08-cr7-faltam-12/fotos/bola.jpg",
+   "photo_cx": 0.5,
+   "label": "A POLÊMICA",
+   "chapter": "Nº 02",
+   "date": "E O PELÉ?",
+   "title": "Mil, mas com amistosos",
+   "chips": [
+    "Pelé e Romário contaram amistosos",
+    "Em jogos oficiais, ninguém fez 1000"
+   ]
+  },
+  {
+   "type": "number",
+   "photo": "2026-12/futestrelas-2026-12-08-cr7-faltam-12/fotos/alnassr.jpg",
+   "photo_cx": 0.5,
+   "label": "A META",
+   "chapter": "Nº 03",
+   "date": "AL NASSR",
+   "number": "1000",
+   "number_size": 300,
+   "number_x": 80,
+   "lines": [
+    "gols oficiais.",
+    "Só depois ele para."
+   ],
+   "note": "Promessa dele, aos 41 anos."
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-08-cr7-faltam-12/fotos/falta.jpg",
+   "photo_cx": 0.5,
+   "lines": [
+    "Se fizer 1000, passa o Pelé?",
+    "Sim ou não aí."
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-08-cr7-faltam-12/fotos/alnassr2.jpg",
+   "photo_cx": 0.5,
+   "photo_dark": 0.4,
+   "follow": true,
+   "lines": [
+    "O gol 1000 sai aqui.",
+    "Segue pra não perder!"
+   ]
+  }
+ ]
+}

@@ -91,3 +91,4 @@
 - Doha_Dhow_Harbour_Skyline_View_at_Night_07 e _11 — Zairon, CC BY 4.0 (2026-12/futestrelas-2026-12-08-esquenta-toluca)
 - Estadio_Nemesio_Diez_-_Clausura_2025_final_(2), (6), (8) — Morogris, CC BY-SA 4.0 (idem)
 - PSG_Ultras_in_2019 — Vincenzo.togni, CC BY-SA 4.0 (idem)
+- 2026-12-08 cr7-faltam-12: real_v, real_v2 (Goatling, CC BY-SA 2.0); manu (Tsutomu Takasu, CC BY 2.0); alnassr_gol (Alawaalpark stadium, CC BY-SA 4.0); bola — Bola de Ouro 2008 no museu do Bernabéu (Ank Kumar, CC BY-SA 4.0); alnassr, alnassr2 (Alina.chiorean, CC BY-SA 4.0); falta (Campeones 2008, CC0)
