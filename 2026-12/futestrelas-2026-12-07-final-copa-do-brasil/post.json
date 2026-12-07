@@ -1,0 +1,95 @@
+{
+ "id": "futestrelas-2026-12-07-final-copa-do-brasil",
+ "account": "futestrelas2026",
+ "handle": "@futestrelas2026",
+ "layout": "lenda",
+ "type": "reel",
+ "accent": [
+  40,
+  170,
+  90
+ ],
+ "cover_t": 0.2,
+ "static_hook": true,
+ "logo": "tools/logo_futestrelas.png",
+ "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
+ "hook_cuts": [
+  "2026-12/futestrelas-2026-12-07-final-copa-do-brasil/fotos/h1.jpg",
+  "2026-12/futestrelas-2026-12-07-final-copa-do-brasil/fotos/h2.jpg",
+  "2026-12/futestrelas-2026-12-07-final-copa-do-brasil/fotos/h3.jpg"
+ ],
+ "cut_every": 0.45,
+ "hook_punch": true,
+ "scenes": [
+  {
+   "type": "hook",
+   "photo": "2026-12/futestrelas-2026-12-07-final-copa-do-brasil/fotos/h1.jpg",
+   "photo_cx": 0.5,
+   "photo_dark": 0.62,
+   "names": "PALMEIRAS CAMPEÃO",
+   "big": "2 x 1 no Grêmio.",
+   "slam": "DOBRADINHA!",
+   "slam_at": 0,
+   "slam_size": 124,
+   "small": ""
+  },
+  {
+   "type": "match",
+   "photo": "2026-12/futestrelas-2026-12-07-final-copa-do-brasil/fotos/h3.jpg",
+   "photo_cx": 0.5,
+   "label": "FINAL",
+   "chapter": "Nº 01",
+   "date": "06.12 · BRASÍLIA",
+   "score": [
+    "Grêmio",
+    "1",
+    "2",
+    "Palmeiras"
+   ],
+   "title": "Resolveu no 1º tempo",
+   "chips": [
+    "Flaco 24' (pên.) e Arias 40'",
+    "Wallace 33' do 2º tempo"
+   ]
+  },
+  {
+   "type": "number",
+   "photo": "2026-12/futestrelas-2026-12-07-final-copa-do-brasil/fotos/h2.jpg",
+   "photo_cx": 0.5,
+   "label": "PENTA",
+   "chapter": "Nº 02",
+   "date": "COPA DO BRASIL",
+   "number": "5",
+   "number_size": 700,
+   "number_x": 420,
+   "lines": [
+    "Copas do Brasil.",
+    "Iguala Grêmio e Flamengo."
+   ],
+   "note": "8 dias depois do tetra da Libertadores."
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-07-final-copa-do-brasil/fotos/h1.jpg",
+   "photo_cx": 0.5,
+   "lines": [
+    "Libertadores e Copa do Brasil em 8 dias.",
+    "Quem para esse Palmeiras?"
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-07-final-copa-do-brasil/fotos/h3.jpg",
+   "photo_cx": 0.6,
+   "photo_dark": 0.4,
+   "follow": true,
+   "lines": [
+    "Todo resultado grande passa aqui.",
+    "Segue pra não perder!"
+   ]
+  }
+ ],
+ "read_base": 1.0,
+ "read_per_word": 0.3,
+ "min_dur": 3.0
+}

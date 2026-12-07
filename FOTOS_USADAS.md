@@ -85,3 +85,6 @@
 - Maracan__stadium_jpg.jpg — Leandro Neumann Ciuffo, CC BY 2.0 (idem)
 - Torcida_do_Vasco_jpg.jpg — Ivan Hernández, CC BY 2.0 (idem)
 - Estadio_Maracan___Rio_de_Janeiro_BRA_1__jpg.jpg e _2_ — Stefano Vigorelli, CC BY-SA 4.0 (idem)
+- mane_garrincha_externo.jpg — "Estadio Mane Garrincha 02.jpg", Luis Dantas, domínio público (2026-12/futestrelas-2026-12-07-final-copa-do-brasil)
+- allianz_jogo_2022.jpg — "Palmeiras atletico mg brasileiro 2022.png", TV Alviverde, CC BY 3.0 (2026-12/futestrelas-2026-12-07-final-copa-do-brasil)
+- allianz_jogo_mai2022.jpg — "Palmeiras fluminense 08mai2022.png", TV Alviverde, CC BY 3.0 (2026-12/futestrelas-2026-12-07-final-copa-do-brasil)
