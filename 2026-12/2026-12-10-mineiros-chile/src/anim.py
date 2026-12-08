@@ -31,7 +31,7 @@ for f in range(1, f_end + 1, 2):
 set_interp(WROD, 'LINEAR')
 
 # broca com bilhete na superfície: abertura (subindo) e revelação (já fora)
-for f in range(1, f_end + 1, 2):
+for f in range(1, f_end + 1):
     t = (f - 1) / FPS
     if t < s2: z = 0.35 + 0.9 * ease_io(t / 4.0)
     elif s7 <= t < S7B: z = 1.0 + 0.4 * ease_io((t - s7) / 2.0)
@@ -43,12 +43,12 @@ set_interp(BIT, 'LINEAR')
 
 # poço e cápsula Fênix (revelação, segunda metade)
 CAPT0, CAPT1 = S7B + 0.4, s8 - 0.6
-for f in range(1, f_end + 1, 2):
+for f in range(1, f_end + 1):
     t = (f - 1) / FPS
     if t < S7B: SHAFT.location.z = -5000; CAP.location = HIDE
     else:
         SHAFT.location.z = ZR / 2 + 3
-        u = ease_io((t - CAPT0) / (CAPT1 - CAPT0)); CAP.location = (RX - 3, FY - 0.9, ZR + 0.2 + (-ZR + 0.5) * u)
+        u = ease_io((t - CAPT0) / (CAPT1 - CAPT0)); CAP.location = (RX - 3, FY - 0.9, -70.0 + 70.5 * u)
     SHAFT.keyframe_insert('location', frame=f); CAP.keyframe_insert('location', frame=f)
 set_interp(SHAFT, 'CONSTANT'); set_interp(CAP, 'LINEAR')
 

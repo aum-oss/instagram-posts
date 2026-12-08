@@ -24,7 +24,7 @@ const ramp = (t: number, a: number, b: number) => interpolate(t, [a, b], [0, 1],
 type Sky = [string, string];
 const SKY: [number, Sky][] = [
   [0, ['#c98b5a', '#f0cfa0']], [s2, ['#7aa7d0', '#e8d6b8']], [s2 + 4.6, ['#120d0a', '#2a1e17']],
-  [s7, ['#7aa7d0', '#ead9bd']], [wt(7, 'Eles'), ['#120d0a', '#2a1e17']], [s8, ['#3a2f4a', '#d99066']],
+  [s7, ['#7aa7d0', '#ead9bd']], [wt(7, 'Eles'), ['#120d0a', '#2a1e17']], [s8 - 2.6, ['#7aa7d0', '#ead9bd']], [s8, ['#3a2f4a', '#d99066']],
 ];
 const skyAt = (t: number) => { let s = SKY[0][1]; for (const [a, c] of SKY) if (t >= a) s = c; return s; };
 
@@ -220,7 +220,7 @@ const LA = wt(5, 'Lá'); const S7B = wt(7, 'Eles');
 export const Reel: React.FC = () => {
   const f = useCurrentFrame(); const t = f / FPS;
   const [top, bot] = skyAt(t);
-  const under = (t >= s2 + 4.6 && t < s7) || (t >= S7B && t < s8);
+  const under = (t >= s2 + 4.6 && t < s7) || (t >= S7B && t < s8 - 2.6);
   const frameNo = String(Math.min(f + 1, Math.ceil(TOTAL * FPS))).padStart(5, '0');
   const dust = t >= s3 + 1.4 && t < s4 ? interpolate(t, [s3 + 1.4, s3 + 3.0, s4], [0, 0.85, 0.5], clamp) : 0;
   const shake = t >= s3 + 1.5 && t < s3 + 4.2 ? Math.sin(t * 51) * 12 * (1 - (t - s3 - 1.5) / 2.7) : (t >= s6 + 2.2 && t < s6 + 2.8 ? Math.sin(t * 60) * 8 : 0);

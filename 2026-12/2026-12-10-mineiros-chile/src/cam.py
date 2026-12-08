@@ -6,7 +6,7 @@ c = cam.constraints.new('TRACK_TO'); c.target = tgt; c.track_axis = 'TRACK_NEGAT
 B = BITPOS
 REF = Vector((RX, FY - 2.5, ZR + 1.6))
 def capz(t):
-    u = ease_io((t - CAPT0) / (CAPT1 - CAPT0)); return ZR + 0.2 + (-ZR + 0.5) * u
+    u = ease_io((t - CAPT0) / (CAPT1 - CAPT0)); return -70.0 + 70.5 * u
 SEGS = [
     [(0.0, V3(B + Vector((1.2, -2.6, 2.0))), V3(B + Vector((0, 0, 1.2))), 50), (s2, V3(B + Vector((0.9, -2.0, 1.8))), V3(B + Vector((0, 0, 1.5))), 50)],
     [(s2, (0, -1080, -330), (0, FY, -370), 24), (s2 + 4.5, (0, -1040, -350), (0, FY, -380), 24), (s3, (RX, FY - 70, ZR + 8), V3(REF), 30)],
@@ -16,7 +16,7 @@ SEGS = [
      (LA, (RX + 10, -470, -560), (RX + 10, FY, -560), 30), (s6, (RX + 10, -430, -590), (RX + 10, FY, -590), 30)],
     [(s6, (RX + 2, FY - 34, ZR + 18), (RX + 1, FY, ZR + 4), 28), (s7, (RX + 2, FY - 28, ZR + 14), (RX + 1, FY, ZR + 3), 28)],
     [(s7, V3(B + Vector((0.5, -2.6, 2.3))), V3(B + Vector((0, -0.2, 2.3))), 45), (S7B - 0.05, V3(B + Vector((0.35, -1.9, 2.4))), V3(B + Vector((0, -0.2, 2.4))), 45)],
-    dense(S7B, s8, lambda t: Vector((RX + 3, FY - 26, capz(t) + 5)), lambda t: Vector((RX - 3, FY, capz(t) + 2)), 30),
+    dense(S7B, s8, lambda t: Vector((RX + 4, FY - 30, capz(t) + 6)), lambda t: Vector((RX - 3, FY, capz(t) + 2)), 30),
     [(s8, (RX - 30, FY - 70, 30), (RX, FY + 40, 2), 28), (TOTAL + 0.5, (RX - 40, FY - 110, 55), (RX, FY + 60, 0), 28)],
 ]
 def lerp(a, b, u): return tuple(x + (y - x) * u for x, y in zip(a, b))

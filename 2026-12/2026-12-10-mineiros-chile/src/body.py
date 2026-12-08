@@ -72,10 +72,10 @@ def man(loc, name, s=1.0, coat=None, sit=False, helmet=True):
 # ------------------------------------------------ bloco em corte (raio-X da montanha)
 FY = -30.0                       # face do corte
 ZB = -800.0
-blk = box((0, 201, (ZB + 0) / 2), (900, 460, -ZB), ROCK, 'block')
+blk = box((0, 201, (ZB - 0.6) / 2), (900, 460, -ZB - 0.6), ROCK, 'block')
 plane_uv(-450, 450, ZB, 0, FY - 0.02, STRATA, 'face', uscale=1.8, vscale=1.0)
 # superfície (só atrás do corte)
-ground_uv(-1500, 1500, FY, 2500, 0.0, SAND, 'ground', rep=40)
+ground_uv(-1500, 1500, FY, 2500, 0.0, SAND, 'ground', rep=3)
 # morros ao fundo
 for k in range(14):
     x = -1400 + k * 210 + random.uniform(-50, 50); y = random.uniform(900, 1800)
@@ -101,7 +101,7 @@ ROOMO = part(room, 'room')
 # mineiros no refúgio
 MEN = []
 spots = [(-5, -2.5, True), (-3.4, -4.4, True), (-1.5, -2.2, True), (0.4, -4.8, True), (2.2, -2.6, True), (4, -4.2, True), (5.6, -2.4, True),
-         (-6, -5.2, False), (6.4, -5.4, False), (-0.6, -1.4, False), (3.2, -1.3, False), (1.2, -3.4, True)]
+         (-6, -5.2, False), (6.4, -5.4, False), (-0.6, -1.4, False), (3.2, -1.3, False), (-1.2, -5.6, True)]
 for k, (dx, dy, sit) in enumerate(spots):
     m_ = man((RX + dx, FY + dy, ZR), 'm%d' % k, 0.95, coat=COATS[k % 5], sit=sit)
     m_.rotation_euler = (0, 0, math.atan2(dx, -(dy + 3.2)) + math.pi + random.uniform(-0.3, 0.3)); MEN.append(m_)
