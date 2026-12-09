@@ -1,0 +1,105 @@
+{
+ "id": "futestrelas-2026-12-09-palmeiras-toluca",
+ "account": "futestrelas2026",
+ "handle": "@futestrelas2026",
+ "layout": "lenda",
+ "type": "reel",
+ "accent": [
+  46,
+  160,
+  90
+ ],
+ "cover_t": 0.2,
+ "static_hook": true,
+ "logo": "tools/logo_futestrelas.png",
+ "credit": "Fotos: Wikimedia Commons (créditos na legenda)",
+ "hook_cuts": [
+  [
+   "2026-12/futestrelas-2026-12-09-palmeiras-toluca/fotos/sosa_verde_b.jpg",
+   0.5
+  ],
+  "2026-12/futestrelas-2026-12-09-palmeiras-toluca/fotos/flaco_sosa_b.jpg",
+  "2026-12/futestrelas-2026-12-09-palmeiras-toluca/fotos/sosa_claro_b.jpg"
+ ],
+ "cut_every": 0.45,
+ "hook_punch": true,
+ "read_base": 1.0,
+ "read_per_word": 0.3,
+ "min_dur": 3.0,
+ "scenes": [
+  {
+   "type": "hook",
+   "photo": "2026-12/futestrelas-2026-12-09-palmeiras-toluca/fotos/sosa_verde_b.jpg",
+   "photo_cx": 0.5,
+   "photo_dark": 0.6,
+   "names": "PALMEIRAS 2 x 1 TOLUCA",
+   "small": "",
+   "big": "Decidiu a Libertadores. Decidiu de novo.",
+   "slam": "SOSA.",
+   "slam_at": 0,
+   "slam_size": 130
+  },
+  {
+   "type": "match",
+   "photo": "2026-12/futestrelas-2026-12-09-palmeiras-toluca/fotos/sosa_claro2_p.jpg",
+   "photo_cx": 0.5,
+   "label": "O JOGO",
+   "chapter": "Nº 01",
+   "date": "DOHA · 09/12",
+   "title": "Flaco abriu aos 13'",
+   "chips": [
+    "Castro empatou aos 18'",
+    "Sosa fez o 2º aos 81'"
+   ]
+  },
+  {
+   "type": "match",
+   "photo": "2026-12/futestrelas-2026-12-09-palmeiras-toluca/fotos/flaco_sosa_p.jpg",
+   "photo_cx": 0.5,
+   "label": "O HERÓI",
+   "chapter": "Nº 02",
+   "date": "DE NOVO",
+   "title": "Gol do título da Liberta",
+   "chips": [
+    "Agora, o gol da vitória em Doha",
+    "Dérbi das Américas é verde"
+   ]
+  },
+  {
+   "type": "number",
+   "photo": "2026-12/futestrelas-2026-12-09-palmeiras-toluca/fotos/sosa_claro_p.jpg",
+   "photo_cx": 0.5,
+   "label": "FALTAM",
+   "chapter": "Nº 03",
+   "date": "MUNDIAL",
+   "number": "2",
+   "number_size": 300,
+   "number_x": 80,
+   "lines": [
+    "jogos para o",
+    "título mundial."
+   ],
+   "note": "Sábado (12/12): Mamelodi Sundowns. Depois, o PSG."
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-09-palmeiras-toluca/fotos/sosa_verde_p.jpg",
+   "photo_cx": 0.5,
+   "lines": [
+    "Passa pelo Sundowns?",
+    "Crava o placar aí."
+   ]
+  },
+  {
+   "type": "cta",
+   "photo": "2026-12/futestrelas-2026-12-09-palmeiras-toluca/fotos/flaco_sosa_p.jpg",
+   "photo_cx": 0.5,
+   "photo_dark": 0.4,
+   "follow": true,
+   "lines": [
+    "Sábado tem semi aqui.",
+    "Segue pra não perder!"
+   ]
+  }
+ ]
+}

@@ -93,3 +93,4 @@
 - PSG_Ultras_in_2019 — Vincenzo.togni, CC BY-SA 4.0 (idem)
 - 2026-12-08 cr7-faltam-12: real_v, real_v2 (Goatling, CC BY-SA 2.0); manu (Tsutomu Takasu, CC BY 2.0); alnassr_gol (Alawaalpark stadium, CC BY-SA 4.0); bola — Bola de Ouro 2008 no museu do Bernabéu (Ank Kumar, CC BY-SA 4.0); alnassr, alnassr2 (Alina.chiorean, CC BY-SA 4.0); falta (Campeones 2008, CC0)
 - 2026-12-07 pele-x-maradona (todas domínio público, Wikimedia Commons): Pele_celebrating_1970 (AP); 1970_Pele_Scores_World_Cup_Goal_Against_Czechoslovakia (UPI); Pelé_goal_1958_WC_final e Pelé_jump_1958 (Scanpix); Pelé_Sivori_Torino_1961; Maradona-Mundial_86_con_la_copa; Maradona_vs_belgium_world_cup_1986; Maradona_argentinos_vs_velez; Maradona_napoli_uefa_cup; Maradona_shilton_mano_dios
+- 2026-12-09 palmeiras-toluca: flaco_sosa (Flaco-lopez-ramon-sosa-agustin-giay-mauricio-libertadores.jpg), sosa_verde, sosa_claro, sosa_claro2 (Ramon-Sosa-Palmeiras-Jacuipense-abr26*.jpg), todas NullReason CC BY-SA 4.0
