@@ -49,3 +49,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-12-08 · nomad · RAIO-X Andes 1972 parte 1 (3D Blender + Remotion, narração Adrian, legenda palavra a palavra conferida com Whisper) · pronto, usuário publica
 - 2026-12-09 · nomad · RAIO-X Andes 1972 parte 2 (3D + Remotion, Whisper; tela 'Já segue' com voz) · pronto, usuário publica
 - 2026-12-10 · nomad · RAIO-X Os 33 mineiros do Chile (vídeo único, Método Loop Infinito: gancho, intensificador, 2 reganchos) · pronto, usuário publica
+- 2026-12-11 · nomad · RAIO-X Stanislav Petrov em MANGÁ (quadros IA Canva Pro + render Python/cairo, narração Adrian, Método Loop Infinito) · pronto, usuário publica
