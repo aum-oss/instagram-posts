@@ -52,3 +52,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-12-11 · nomad · RAIO-X Stanislav Petrov em MANGÁ (quadros IA Canva Pro + render Python/cairo, narração Adrian, Método Loop Infinito) · pronto, usuário publica
 - 2026-12-12 · nomad · RAIO-X Planador de Gimli em MANGÁ (Canva Pro + render Python/cairo, narração Adrian, Loop Infinito) · pronto, usuário publica
 - 2026-12-13 · nomad · Carrossel BLUEPRINT Reator de Chernobyl (Canva, 7 slides) · pronto, usuário publica · design DAHdU0WERQk
+- 2026-12-10 · futebol · Carrossel Canva 'Tríplice Coroa?' Palmeiras (8 slides) · pronto, usuário publica · design DAHdVQO7Xdk
