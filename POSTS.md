@@ -53,3 +53,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-12-12 · nomad · RAIO-X Planador de Gimli em MANGÁ (Canva Pro + render Python/cairo, narração Adrian, Loop Infinito) · pronto, usuário publica
 - 2026-12-13 · nomad · Carrossel BLUEPRINT Reator de Chernobyl (Canva, 7 slides) · pronto, usuário publica · design DAHdU0WERQk
 - 2026-12-10 · futebol · Reel 9:16 (26 s, sem áudio) feito dos 8 slides Canva "Tríplice Coroa?" Palmeiras · pronto, usuário publica · design DAHdVQO7Xdk
+- 2026-12-11 · futebol · Reel MANGÁ Ronaldinho aplaudido no Bernabéu (2005), 12 quadros IA Canva Pro + narração Adrian, Loop Infinito, 1:25 · pronto, usuário publica
