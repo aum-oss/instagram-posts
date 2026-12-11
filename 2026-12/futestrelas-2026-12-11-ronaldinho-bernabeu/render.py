@@ -64,46 +64,46 @@ shot(6.32, 15.0, [P('stadium', FULL, (C, 1500, 1536), (C, 1500, 1200), 6.32, 15.
      [('box', 6.6, 9.4, dict(lines=['19/11/2005'], x=60, y=80, size=86, rot=-2)),
       ('box', 9.5, 15.0, dict(lines=['SANTIAGO BERNABÉU'], x=60, y=80, size=80, rot=-2)),
       ('box', 11.3, 15.0, dict(lines=['REAL 0 x 0 BARÇA'], x=0, y=1060, size=90, rot=2, center=True, red=True))])
-shot(15.0, 19.2, [P('hook', FULL, (C, 1500, 1100), (C, 1350, 800), 15.0, 19.2)],
+shot(15.0, 19.2, [P('hook', FULL, (C, 1500, 1300), (820, 1350, 850), 15.0, 19.2)],
      [('sfx', 16.7, 19.2, dict(text='RONALDINHO', x=540, y=260, size=150, rot=-5, col='red')),
       ('box', 17.9, 19.2, dict(lines=['NO AUGE'], x=0, y=1100, size=90, rot=-2, center=True))])
-shot(19.2, 25.3, [P('eto', FULL, (C, 1500, 1536), (900, 1600, 1250), 19.2, 25.3, shake=3)],
-     [('box', 19.5, 25.3, dict(lines=["14' ETO'O"], x=60, y=80, size=86, rot=-2)),
-      ('sfx', 22.2, 25.3, dict(text='GOL!', x=780, y=460, size=220, rot=8, col='white')),
-      ('box', 23.3, 25.3, dict(lines=['REAL 0 x 1 BARÇA'], x=0, y=1060, size=90, rot=2, center=True, red=True))])
-shot(25.3, 28.3, [P('boot', FULL, (C, 1500, 1536), (900, 1500, 1100), 25.3, 28.3, shake=6)],
-     [('sfx', 25.6, 28.3, dict(text='VRUUUM!', x=540, y=280, size=180, rot=-8, col='red'))])
-shot(28.3, 34.5, [P('drib', FULL, (C, 1500, 1536), (900, 1400, 1150), 28.3, 34.5, shake=2)],
-     [('box', 28.6, 34.5, dict(lines=["59' RONALDINHO"], x=60, y=80, size=86, rot=-2)),
-      ('sfx', 32.4, 34.5, dict(text='ZIG!', x=250, y=560, size=170, rot=-10, col='white')),
-      ('sfx', 33.3, 34.5, dict(text='ZAG!', x=330, y=860, size=170, rot=8, col='red'))])
-shot(34.5, 37.8, [P('goal', FULL, (C, 1300, 1536), (1000, 900, 1100), 34.5, 37.8, shake=7)],
-     [('sfx', 35.4, 37.8, dict(text='GOOOL!', x=540, y=1000, size=220, rot=-6, col='red')),
-      ('box', 36.6, 37.8, dict(lines=['REAL 0 x 2 BARÇA'], x=0, y=1180, size=90, rot=2, center=True, red=True))])
-shot(37.8, 45.3, [P('messi', FULL, (C, 1500, 1536), (C, 1750, 950), 37.8, 45.3)],
-     [('box', 40.6, 45.3, dict(lines=['PRIMEIRO CLÁSSICO'], x=60, y=80, size=86, rot=-2)),
-      ('stamp', 43.1, 45.3, dict(text='18 ANOS', x=760, y=420, size=120, rot=6))])
-shot(45.3, 49.3, [P('legend', FULL, (C, 1700, 1536), (C, 1550, 1050), 45.3, 49.3)],
-     [('box', 47.6, 49.3, dict(lines=['SÓ MARADONA...'], x=0, y=260, size=100, rot=-2, center=True, red=True))])
-shot(49.3, 55.4, [P('third', FULL, (C, 1500, 1536), (850, 1500, 1150), 49.3, 55.4, shake=3)],
-     [('box', 49.6, 55.4, dict(lines=["77' DE NOVO!"], x=60, y=80, size=86, rot=-2)),
-      ('sfx', 53.3, 55.4, dict(text='DRIBLE!', x=320, y=1160, size=160, rot=-8, col='red'))])
-shot(55.4, 60.6, [P('fans', FULL, (C, 1800, 1300), (C, 1500, 1536), 55.4, 60.6)],
-     [('box', 55.5, 60.6, dict(lines=['REAL 0 x 3 BARÇA'], x=0, y=80, size=96, rot=-2, center=True, red=True)),
-      ('sfx', 57.6, 60.6, dict(text='DE PÉ!', x=540, y=520, size=210, rot=5, col='white')),
-      ('sfx', 59.2, 60.6, dict(text='CLAP! CLAP!', x=540, y=820, size=120, rot=-5, col='red'))])
-shot(60.6, 76.8, [P('gold', FULL, (C, 1500, 1536), (C, 1350, 1000), 60.6, 76.8)],
-     [('box', 61.3, 70.4, dict(lines=['SEGUNDO DO BARÇA', 'APLAUDIDO NO BERNABÉU'], x=60, y=80, size=74, rot=-2)),
-      ('box', 64.4, 70.4, dict(lines=['ANTES: SÓ MARADONA (1983)'], x=60, y=300, size=74, rot=2, red=True)),
-      ('stamp', 69.3, 76.8, dict(text='BOLA DE OURO 2005', x=540, y=1150, size=86, rot=-4)),
-      ('box', 70.5, 76.8, dict(lines=['207 JOGOS'], x=60, y=80, size=90, rot=-2)),
-      ('box', 71.9, 76.8, dict(lines=['94 GOLS'], x=60, y=230, size=90, rot=2, red=True)),
-      ('box', 73.6, 76.8, dict(lines=['2 LA LIGA'], x=60, y=380, size=90, rot=-2)),
-      ('box', 75.4, 76.8, dict(lines=['1 CHAMPIONS'], x=60, y=530, size=90, rot=2, red=True))])
-shot(76.8, TOTAL + 0.1, [P('split', FULL, (C, 1360, 1536), (C, 1360, 1380), 76.8, TOTAL)],
-     [('label', 77.0, TOTAL + 1, dict(text='1  RONALDINHO', x=330, y=140, size=100, rot=-4)),
-      ('label', 78.0, TOTAL + 1, dict(text='2  MESSI', x=720, y=1060, size=100, rot=4)),
-      ('box', 81.6, TOTAL + 1, dict(lines=['COMENTA 1 OU 2'], x=0, y=1690, size=90, rot=-2, center=True, red=True))])
+shot(19.2, 24.45, [P('eto', FULL, (C, 1500, 1536), (900, 1600, 1250), 19.2, 24.45, shake=3)],
+     [('box', 19.5, 24.45, dict(lines=["14' ETO'O"], x=60, y=80, size=86, rot=-2)),
+      ('sfx', 22.2, 24.45, dict(text='GOL!', x=780, y=460, size=220, rot=8, col='white')),
+      ('box', 23.3, 24.45, dict(lines=['REAL 0 x 1 BARÇA'], x=0, y=1060, size=90, rot=2, center=True, red=True))])
+shot(24.45, 27.45, [P('boot', FULL, (C, 1500, 1536), (900, 1500, 1100), 24.45, 27.45, shake=6)],
+     [('sfx', 24.75, 27.45, dict(text='VRUUUM!', x=540, y=280, size=180, rot=-8, col='red'))])
+shot(27.45, 33.65, [P('drib', FULL, (C, 1500, 1536), (900, 1400, 1150), 27.45, 33.65, shake=2)],
+     [('box', 27.75, 33.65, dict(lines=["59' RONALDINHO"], x=60, y=80, size=86, rot=-2)),
+      ('sfx', 31.55, 33.65, dict(text='ZIG!', x=250, y=560, size=170, rot=-10, col='white')),
+      ('sfx', 32.45, 33.65, dict(text='ZAG!', x=330, y=860, size=170, rot=8, col='red'))])
+shot(33.65, 36.95, [P('goal', FULL, (C, 1300, 1536), (1000, 900, 1100), 33.65, 36.95, shake=7)],
+     [('sfx', 34.55, 36.95, dict(text='GOOOL!', x=540, y=1000, size=220, rot=-6, col='red')),
+      ('box', 35.75, 36.95, dict(lines=['REAL 0 x 2 BARÇA'], x=0, y=1180, size=90, rot=2, center=True, red=True))])
+shot(36.95, 44.45, [P('messi', FULL, (C, 1500, 1536), (C, 1750, 950), 36.95, 44.45)],
+     [('box', 39.75, 44.45, dict(lines=['PRIMEIRO CLÁSSICO'], x=60, y=80, size=86, rot=-2)),
+      ('stamp', 42.25, 44.45, dict(text='18 ANOS', x=760, y=420, size=120, rot=6))])
+shot(44.45, 48.45, [P('legend', FULL, (C, 1700, 1536), (C, 1550, 1050), 44.45, 48.45)],
+     [('box', 46.75, 48.45, dict(lines=['SÓ MARADONA...'], x=0, y=260, size=100, rot=-2, center=True, red=True))])
+shot(48.45, 54.55, [P('third', FULL, (C, 1500, 1536), (850, 1500, 1150), 48.45, 54.55, shake=3)],
+     [('box', 48.75, 54.55, dict(lines=["77' DE NOVO!"], x=60, y=80, size=86, rot=-2)),
+      ('sfx', 52.45, 54.55, dict(text='DRIBLE!', x=320, y=1160, size=160, rot=-8, col='red'))])
+shot(54.55, 59.75, [P('fans', FULL, (C, 1800, 1300), (C, 1500, 1536), 54.55, 59.75)],
+     [('box', 54.65, 59.75, dict(lines=['REAL 0 x 3 BARÇA'], x=0, y=80, size=96, rot=-2, center=True, red=True)),
+      ('sfx', 56.75, 59.75, dict(text='DE PÉ!', x=540, y=520, size=210, rot=5, col='white')),
+      ('sfx', 58.35, 59.75, dict(text='CLAP! CLAP!', x=540, y=820, size=120, rot=-5, col='red'))])
+shot(59.75, 75.95, [P('gold', FULL, (C, 1500, 1536), (C, 1350, 1000), 59.75, 75.95)],
+     [('box', 60.45, 69.55, dict(lines=['SEGUNDO DO BARÇA', 'APLAUDIDO NO BERNABÉU'], x=60, y=80, size=74, rot=-2)),
+      ('box', 63.55, 69.55, dict(lines=['ANTES: SÓ MARADONA (1983)'], x=60, y=300, size=74, rot=2, red=True)),
+      ('stamp', 68.45, 75.95, dict(text='BOLA DE OURO 2005', x=540, y=1150, size=86, rot=-4)),
+      ('box', 69.65, 75.95, dict(lines=['207 JOGOS'], x=60, y=80, size=90, rot=-2)),
+      ('box', 71.05, 75.95, dict(lines=['94 GOLS'], x=60, y=230, size=90, rot=2, red=True)),
+      ('box', 72.75, 75.95, dict(lines=['2 LA LIGA'], x=60, y=380, size=90, rot=-2)),
+      ('box', 74.55, 75.95, dict(lines=['1 CHAMPIONS'], x=60, y=530, size=90, rot=2, red=True))])
+shot(75.95, TOTAL + 0.1, [P('split', FULL, (C, 1360, 1536), (C, 1360, 1380), 75.95, TOTAL)],
+     [('label', 76.15, TOTAL + 1, dict(text='1  RONALDINHO', x=330, y=140, size=100, rot=-4)),
+      ('label', 77.15, TOTAL + 1, dict(text='2  MESSI', x=720, y=1060, size=100, rot=4)),
+      ('box', 80.75, TOTAL + 1, dict(lines=['COMENTA 1 OU 2'], x=0, y=1690, size=90, rot=-2, center=True, red=True))])
 
 # ---------- captions ----------
 CH = []
