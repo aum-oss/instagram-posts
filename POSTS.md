@@ -57,3 +57,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-12-11 · futebol · Reel MANGÁ Ronaldo Fenômeno hat-trick em Old Trafford (2003), quadros IA Canva + narração Adrian, Loop Infinito, 1:20 · pronto, usuário publica
 - 2026-12-12 · nomad · RAIO-X Tokaimura 3D (Blender Workbench, narração Adrian, Loop Infinito, 1:22), pedido do @cr7s_iuuu67 · pronto, publicar sáb 14h Paris
 | 2026-12-13 | @digitalnomad2050 | Raio-X Fukushima 3D (81,8 s) | 2026-12/2026-12-13-fukushima-3d | postar 14h Paris |
+| 2026-12-14 | @digitalnomad2050 | Raio-X Three Mile Island 3D (89,7 s) | 2026-12/2026-12-14-three-mile-island-3d | postar 16h Paris |
