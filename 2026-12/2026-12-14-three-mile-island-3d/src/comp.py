@@ -133,7 +133,7 @@ def follow(im, t):
     return b
 
 def flash(im, t):
-    for c, col in ((wtime(1, 'apagada') + 0.2, (0, 0, 0)), (wtime(3, 'apagou') + 0.1, (0, 0, 0)), (wtime(3, 'Só'), (255, 255, 255))):
+    for c, col in ():
         if c - 0.05 <= t < c + 0.6:
             x = (t - c + 0.05) / 0.65; a = (1 - x) ** 2
             L = Image.new('RGBA', (W, H), col + (int(200 * a),)); im.alpha_composite(L)
