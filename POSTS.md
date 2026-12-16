@@ -59,3 +59,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 | 2026-12-13 | @digitalnomad2050 | Raio-X Fukushima 3D (81,8 s) | 2026-12/2026-12-13-fukushima-3d | postar 14h Paris |
 | 2026-12-14 | @digitalnomad2050 | Raio-X Three Mile Island 3D (89,7 s) | 2026-12/2026-12-14-three-mile-island-3d | postar 16h Paris |
 | 2026-12-15 | @digitalnomad2050 | Raio-X Passo Dyatlov 3D (88,5 s) · ganchos G3+G2+G5 | 2026-12/2026-12-15-passo-dyatlov-3d | postar 16h Paris |
+| 2026-12-16 | @digitalnomad2050 | Raio-X Poon Lim 3D (77,4 s) · gancho G1 | 2026-12/2026-12-16-poon-lim-3d | postar assim que pronto |
