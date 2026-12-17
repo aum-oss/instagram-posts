@@ -62,3 +62,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 | 2026-12-16 | @digitalnomad2050 | Raio-X Poon Lim 3D (77,4 s) · gancho G1 | 2026-12/2026-12-16-poon-lim-3d | postar assim que pronto |
 | 2026-12-17 | @digitalnomad2050 | Raio-X ARA San Juan (mangá, 74,5 s) · gancho G1 | 2026-12/2026-12-17-ara-san-juan-manga | postar 8h–10h Paris |
 | 2026-12-18 | nomad | Raio-X UC3 Nautilus / Kim Wall (CinemaIA, Canva Pro) | 2026-12/2026-12-18-nautilus-kim-wall |
+| 2026-12-19 | nomad | Raio-X Lago Nyos (CinemaIA, Canva Pro) | 2026-12/2026-12-19-lago-nyos |
