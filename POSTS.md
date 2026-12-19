@@ -64,3 +64,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 | 2026-12-18 | nomad | Raio-X UC3 Nautilus / Kim Wall (CinemaIA, Canva Pro) | 2026-12/2026-12-18-nautilus-kim-wall |
 | 2026-12-19 | nomad | Raio-X Lago Nyos (CinemaIA, Canva Pro) | 2026-12/2026-12-19-lago-nyos |
 - 2026-12-17 · futebol · Reel MANGÁ Ronaldo Copa 2002 (a volta do Fenômeno), 11 quadros IA Canva Pro (0 Ultra) + narração Adrian, Loop Infinito, 1:27 · pronto, usuário publica
+| 2026-12-20 | nomad | Raio-X Antônio Sena, 36 dias na Amazônia (CinemaIA) | 2026-12/2026-12-20-antonio-sena |
