@@ -66,3 +66,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-12-17 · futebol · Reel MANGÁ Ronaldo Copa 2002 (a volta do Fenômeno), 11 quadros IA Canva Pro (0 Ultra) + narração Adrian, Loop Infinito, 1:27 · pronto, usuário publica
 | 2026-12-20 | nomad | Raio-X Antônio Sena, 36 dias na Amazônia (CinemaIA) | 2026-12/2026-12-20-antonio-sena |
 | 2026-12-21 | nomad | Raio-X Voo 254 da Varig, o número 0270 (CinemaIA, 0 Ultra) | 2026-12/2026-12-21-voo-254-varig |
+| 2026-12-22 | nomad | Raio-X D.B. Cooper (CinemaIA, 1º teste LOOP + CTA no meio, 0 Ultra) | 2026-12/2026-12-22-db-cooper |
