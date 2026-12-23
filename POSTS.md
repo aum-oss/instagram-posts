@@ -68,3 +68,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 | 2026-12-21 | nomad | Raio-X Voo 254 da Varig, o número 0270 (CinemaIA, 0 Ultra) | 2026-12/2026-12-21-voo-254-varig |
 | 2026-12-22 | nomad | Raio-X D.B. Cooper (CinemaIA, 1º teste LOOP + CTA no meio, 0 Ultra) | 2026-12/2026-12-22-db-cooper |
 | 2026-12-23 | nomad | Raio-X Amyr Klink (CinemaIA, LOOP + CTA no meio, 0 Ultra) | 2026-12/2026-12-23-amyr-klink |
+| 2026-12-24 | nomad | Raio-X Trégua de Natal 1914 (CinemaIA, LOOP, gancho novo 3s, 0 Ultra) | 2026-12/2026-12-24-tregua-natal-1914 |
