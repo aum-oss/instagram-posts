@@ -71,3 +71,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 | 2026-12-24 | nomad | Raio-X Trégua de Natal 1914 (CinemaIA, LOOP, gancho novo 3s, 0 Ultra) | 2026-12/2026-12-24-tregua-natal-1914 |
 | 2026-12-26 | nomad | Raio-X Baby Jessica (CinemaIA, LOOP, gancho forte, 0 Ultra) | 2026-12/2026-12-26-baby-jessica |
 | 2026-12-26 | nomad | Raio-X MH370 (CinemaIA, LOOP, gancho forte, 0 Ultra) | 2026-12/2026-12-26-mh370 |
+- 2026-12-27 · Os 3 de Chernobyl (continuação) · 2026-12/2026-12-27-chernobyl-3-mergulhadores/nomad-chernobyl-3.mp4
