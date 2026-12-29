@@ -74,3 +74,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-12-27 · Os 3 de Chernobyl (continuação) · 2026-12/2026-12-27-chernobyl-3-mergulhadores/nomad-chernobyl-3.mp4
 - 2026-12-28 · Enigma: o garoto do U-559 (continuação) · 2026-12/2026-12-28-enigma-u559/nomad-enigma-u559.mp4
 - 2026-12-29 · Pizza bomber (Brian Wells) · 2026-12/2026-12-29-pizza-bomber/nomad-pizza-bomber.mp4
+- 2026-12-30 · Kursk: o bilhete (continuação, CTA sem pausa) · 2026-12/2026-12-30-kursk-bilhete/nomad-kursk-bilhete.mp4
