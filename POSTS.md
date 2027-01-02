@@ -75,3 +75,4 @@ Notícias do dia (manhã, 10h40 Paris) entram aqui conforme forem aprovadas.
 - 2026-12-28 · Enigma: o garoto do U-559 (continuação) · 2026-12/2026-12-28-enigma-u559/nomad-enigma-u559.mp4
 - 2026-12-29 · Pizza bomber (Brian Wells) · 2026-12/2026-12-29-pizza-bomber/nomad-pizza-bomber.mp4
 - 2026-12-30 · Kursk: o bilhete (continuação, CTA sem pausa) · 2026-12/2026-12-30-kursk-bilhete/nomad-kursk-bilhete.mp4
+- 2027-01-02 · Tham Luang: 9 dias no escuro (continuação) · 2027-01/2027-01-02-tham-luang-9-dias/nomad-tham-luang-9-dias.mp4
